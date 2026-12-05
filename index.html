@@ -5,95 +5,53 @@
     <meta charset="utf-8">
     <!-- Match the page width to the device width so responsive CSS works correctly. -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Jasen Speaker Portfolio</title>
+    <title>The JustJasen Jaccolades</title>
     <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
     <script src="js/navigationContent.js" defer></script>
     <script src="js/responsiveDesign.js" defer></script>
-    <script src="js/interactiveGallery.js" defer></script>
-    <script src="js/imageGallery.js" defer></script>
+
+    <style>
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1.4s ease-in forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+
 </head>
 
-<body>
-    <div id="pageBackground" aria-hidden="true"></div>
+<body style="--page-accent: #ffdfdf; --page-background-image: url('images/Checkerboardbackground2.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/Checkerboardbackground2.png'); opacity: 0.1;"></div>
     <div id="left"></div>
 
 
-    <!-- Main Content-->
+
+    <!-- Header-->
     <main id="middle">
-        <section class="portfolio-section" id="about">
-            <h2>About My Work</h2>
-            <p>Jasen Speaker is a Game Designer specializing in level and system design. He has a robust knowledge of Unreal Engine Blueprint and UE specific pipelines, alongside experience in other engines such as Unity and Godot. He's capable of writing great design documentation and has lots of experience of working in large groups</p>
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <img class="fade-in" src="images/JaccoladesLogoGeneric.png" alt="Jaccolades">
+            </h1>
+            <p class="annual-subtitle">The Youtube Award Show of the Year</p>
 
 
-            <!--
-        Content positioning guide:
-        Use .content-row to place items next to each other.
-        Add .content-row--left, .content-row--center, or .content-row--right
-        to choose the row's horizontal position. Add .content-item to each
-        direct child so the items resize and wrap on smaller screens.
 
-        The row is positioned within #middle, so its left, center, and right
-        positions automatically account for the navigation panel.
-    -->
-            <!-- Interactive Gallery Section -->
-            <h3>Games I've worked on</h3>
-            <p>Click on the images below to visit the pages for each project.</p>
-            <div class="interactive-gallery" id="mainGallery">
-                <div class="gallery-thumbs">
-                    <div class="gallery-thumb" data-index="0" data-link="deimos.html" style="background-image: url('images/deimosVertical.png');"></div>
-                    <div class="gallery-thumb" data-index="1" data-link="isovios.html" style="background-image: url('images/echoesVertical.png');"></div>
-                    <div class="gallery-thumb" data-index="2" data-link="infinimart.html" style="background-image: url('images/infinimartVertical.png');"></div>
-                    <div class="gallery-thumb" data-index="3" data-link="aquarium.html" style="background-image: url('images/aquariumVertical.png');"></div>
-                    <div class="gallery-thumb" data-index="4" data-link="aboutme.html" style="background-image: url('images/comingSoonVertical.png');"></div>
-                    <div class="gallery-thumb" data-index="5" data-link="aboutme.html" style="background-image: url('images/aboutMeVertical.png');"></div>
-                </div>
+            <div class="annual-description">
+                <p>Everyone's favorite joke of a streamer is BACK with another exciting event. Take a look around the site to learn more about the Jaccolades, past, present, and future!'</p>
             </div>
-
-            <div class="content-row content-row--center">
-                <div class="content-item">
-
-                    <p>
-                        For this project, I was apart of the Design Team, where I worked alongside other designers to create the levels and gameplay for the game. I also contributed to the design documentation, which was used to communicate our ideas to the rest of the team.
-                    </p>
-
-                </div>
-                <div class="content-item content-item--full">
-                    <!--
-                Reusable image gallery:
-                Change only the images, alt text, and data-caption values.
-                Add or remove gallery-slide items as needed.
-            -->
-                    <div class="image-gallery" tabindex="0" aria-label="Deimos image gallery">
-                        <div class="gallery-window">
-                            <button class="gallery-button gallery-previous" type="button" aria-label="Previous image">&#10094;</button>
-                            <ul class="gallery-slides">
-                                <li class="gallery-slide">
-                                    <img src="images/deimos/deimosimage1.jpg" alt="An image of the mountain you slowly reach during the game" data-caption="An image of the mountain you slowly reach during the game">
-                                </li>
-                                <li class="gallery-slide">
-                                    <img src="images/deimos/deimosimage2.jpg" alt="An area full of brush, and a hyena to encounter" data-caption="An area full of brush, and a hyena to encounter">
-                                </li>
-                                <li class="gallery-slide">
-                                    <img src="images/deimos/deimosimage3.jpg" alt="The wreckage of your ship" data-caption="The wreckage of your ship">
-                                </li>
-                                <li class="gallery-slide">
-                                    <img src="images/deimos/deimosimage4.jpg" alt="The planet from space, aboard your ship where you start the game" data-caption="The planet from space, aboard your ship where you start the game">
-                                </li>
-
-                            </ul>
-                            <button class="gallery-button gallery-next" type="button" aria-label="Next image">&#10095;</button>
-                        </div>
-                        <p class="gallery-caption"></p>
-                        <p class="gallery-status" aria-live="polite"></p>
-                        <div class="gallery-pagination" aria-label="Choose an image"></div>
-                    </div>
-                </div>
-            </div>
-
         </section>
-    </main>
-    <!--End main content-->
 
+        <!-- End Header-->
+        <!-- Main Content-->
+        <!-- Award Categories Container -->
+
+    </main>
+    <!--Nav dont delete-->
 
     <div id="nav">
 
@@ -103,8 +61,6 @@
 
         <button type="button" id="backToTop">Back to top</button>
     </div>
-
-    
 
 </body>
 </html>

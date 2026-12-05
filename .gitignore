@@ -30,9 +30,11 @@ pnpm-debug.log*
 .vscode/*
 !.vscode/extensions.json
 .idea/
-.vs/
+**/.vs/
 *.suo
 *.user
+*.dbmdl
+*.jfm
 *.swp
 *~
 
