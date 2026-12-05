@@ -1,0 +1,180 @@
+<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>??? Error please leave page</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+
+    <style>
+        body {
+            background-color: #111;
+            color: #0092fc;
+            font-family: monospace;
+            padding: 40px;
+            transition: all 0.3s ease;
+        }
+
+        input, button {
+            background-color: #222;
+            color: #0092fc;
+            border: 1px solid #0092fc;
+            padding: 8px;
+            font-family: monospace;
+        }
+
+        #output-box {
+            margin-top: 20px;
+            font-size: 1.2rem;
+        }
+        /* Example special effect class */
+        body.inverted {
+            background-color: #ff2222;
+            color: #000000;
+        }
+    </style>
+
+</head>
+
+<body style="--page-accent: #007cd5; --page-background-image: url('images/2025/temp.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/2025/temp.png'); opacity: 0.25;"></div>
+    <div id="left"></div>
+
+    <main id="middle">
+        <form id="code-form">
+            <label for="secret-input">ENTER INPUT:</label>
+            <input type="text" id="secret-input" autocomplete="off" placeholder="Tell here...">
+            <button type="submit">SUBMIT</button>
+        </form>
+
+        <!-- The output text that will change -->
+        <p id="output-box">Awaiting input...</p>
+
+        <p>Context: When I make this page public, this page won't be on the nav bar and will only be findable by scrolling down in the SkeleDash section. Its supposed to be a bit of a lowkey secret, hence the weird title and the minnimal presentation. Users can input various secret codes here
+        which I store in a CSV file. Most codes just cause new text to appear, but some cause special effects. Try out some of the codes from the cheat sheet below.'</p>
+        <p>Cheat sheet: green, input, test, 1, abc, spanish, english</p>
+    </main>
+
+
+
+    <script>
+        const form = document.getElementById('code-form');
+        const inputBox = document.getElementById('secret-input');
+        const outputBox = document.getElementById('output-box');
+        let secretDatabase = {};
+
+        // Attach the form listener 
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            const userCode = inputBox.value.trim().toLowerCase();
+
+            if (userCode === '') {
+                outputBox.textContent = "You didn't type anything.";
+                return;
+            }
+
+            const entry = secretDatabase[userCode];
+            if (entry) {
+                outputBox.textContent = entry.message;
+                if (entry.action && specialActions[entry.action]) {
+                    specialActions[entry.action]();
+                }
+            } else {
+                outputBox.textContent = `ERROR: "${inputBox.value}" is not a valid code.`;
+            }
+            inputBox.value = '';
+        });
+
+        // Define special actions
+        const specialActions = {
+            invertColors: () => document.body.classList.toggle('inverted'),
+            showJournal: () => alert("Journal #3 unlocked!"),
+            colorGreen: () => colorize('#00cf00')
+        };
+
+        //CSV parser
+        function parseCSV(text) {
+            const lines = text.split(/\r?\n/);
+
+            // skip the header row (code,message,action)
+            for (let i = 1; i < lines.length; i++) {
+                const line = lines[i].trim();
+                if (!line) continue;
+
+                const cols = [];
+                let currentCell = '';
+                let insideQuotes = false;
+
+                for (let char of line) {
+                    if (char === '"') {
+                        insideQuotes = !insideQuotes; // Toggle quote state
+                    } else if (char === ',' && !insideQuotes) {
+                        cols.push(currentCell.trim());
+                        currentCell = '';
+                    } else {
+                        currentCell += char;
+                    }
+                }
+                cols.push(currentCell.trim()); // Push the final column
+
+                const code = (cols[0] || '').toLowerCase();
+                if (code) {
+                    secretDatabase[code] = {
+                        message: cols[1] || '',
+                        action: cols[2] || null
+                    };
+                }
+            }
+        }
+
+        // Fetch and load codes.csv
+        fetch('codes.csv')
+            .then(response => {
+                if (!response.ok) throw new Error("Could not find codes.csv");
+                return response.text();
+            })
+            .then(csvText => {
+                parseCSV(csvText);
+                inputBox.placeholder = "Type here...";
+                outputBox.textContent = "Awaiting input...";
+            })
+            .catch(err => {
+                outputBox.textContent = "Database error: " + err.message;
+                console.error(err);
+            });
+
+
+        //write special functions down here
+
+        function colorize(newColor) {
+            document.body.style.setProperty('--page-accent', newColor);
+            document.body.style.setProperty('--accent-blue', newColor);
+            colorizeLogoWhitePixels(logoImg);
+            print("test");
+        }
+
+
+
+
+    </script>
+
+
+
+    
+
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

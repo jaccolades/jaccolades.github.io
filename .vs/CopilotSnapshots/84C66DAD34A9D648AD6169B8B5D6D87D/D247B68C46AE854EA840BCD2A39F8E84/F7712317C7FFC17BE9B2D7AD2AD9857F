@@ -1,0 +1,103 @@
+﻿<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2025 JustJasen Jaccolades</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+    <script src="js/imageGallery.js" defer></script>
+</head>
+
+<body style="--page-accent: #4cff00; --page-background-image: url('images/deimos/deimosimage4.jpg'); --page-background-opacity: 0.9;">
+    <div id="left"></div>
+
+
+    <!-- Main Content-->
+    <main id="middle">
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <img class="annual-logo" src="images/jaccolades2025.svg" alt="Jaccolades 2025">
+            </h1>
+            <p class="annual-subtitle">We Go To Space</p>
+
+            <div class="annual-video">
+                <iframe src="https://www.youtube.com/embed/aHkoK611_nM"
+                        title="Jaccolades 2025 presentation"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+
+            <div class="annual-description">
+                <p>In an effort to keep the Jaccolades safe from interruptions, Jasen goes to space. This quickly goes wrong as his spacecraft immediately begins malfunctioning. Can he figure out who caused this?</p>
+            </div>
+        </section>
+
+        <section class="award-category" aria-labelledby="best-stream-moment-title">
+            <header class="award-category-header">
+                <h2 id="best-stream-moment-title">Best Stream Moment</h2>
+                <p>The absolute best moment to happen on stream all year.</p>
+            </header>
+
+            <div class="award-nominees">
+                <article class="award-nominee">
+                    <h3>Nominee One</h3>
+                    <a class="award-media" href="https://www.youtube.com/watch?v=aHkoK611_nM" target="_blank" rel="noopener noreferrer" aria-label="Watch nominee one on YouTube">
+                        <img src="images/deimos/deimosimage1.jpg" alt="Description of nominee one">
+                    </a>
+                </article>
+
+                <article class="award-nominee">
+                    <h3>Nominee Two</h3>
+                    <a class="award-media award-media--video" href="https://www.youtube.com/watch?v=aHkoK611_nM" target="_blank" rel="noopener noreferrer">
+                        Watch nominee two on YouTube
+                    </a>
+                </article>
+
+                <article class="award-nominee award-nominee--winner">
+                    <h3>Nominee Three</h3>
+                    <div class="award-media">
+                        <img src="images/deimos/deimosimage2.jpg" alt="Description of nominee three">
+                        <span class="winner-badge" aria-label="Winner">★</span>
+                    </div>
+                    <p class="winner-label">Winner</p>
+                </article>
+
+                <article class="award-nominee">
+                    <h3>Nominee Four</h3>
+                    <div class="award-media award-media--embed">
+                        <iframe src="https://www.youtube.com/embed/aHkoK611_nM"
+                                title="Nominee four video"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen></iframe>
+                    </div>
+                </article>
+
+                <article class="award-nominee">
+                    <h3>Nominee Five</h3>
+                    <a class="award-media award-media--video" href="https://www.youtube.com/watch?v=aHkoK611_nM" target="_blank" rel="noopener noreferrer">
+                        Watch nominee five on YouTube
+                    </a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <!--End main content-->
+
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

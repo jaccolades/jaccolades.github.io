@@ -1,0 +1,117 @@
+﻿<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Responsive Design with JavaScript</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+    <script src="js/imageGallery.js" defer></script>
+</head>
+
+<body>
+    <div id="left"></div>
+
+
+    <!-- Main Content-->
+    <main id="middle">
+        <section class="portfolio-section" id="about">
+            <h2>About My Work</h2>
+            <p>Use this area for portfolio sections. Add additional sections as your portfolio grows.</p>
+            <p>Use this area for portfolio sections. Add additional sections as your portfolio grows. Use this area for portfolio sections. Add additional sections as your portfolio grows. Use this area for portfolio sections. Add additional sections as your portfolio grows. Use this area for portfolio sections. Add additional sections as your portfolio grows. Use this area for portfolio sections. Add additional sections as your portfolio grows.</p>
+
+
+            <!--
+                Content positioning guide:
+                Use .content-row to place items next to each other.
+                Add .content-row--left, .content-row--center, or .content-row--right
+                to choose the row's horizontal position. Add .content-item to each
+                direct child so the items resize and wrap on smaller screens.
+
+                The row is positioned within #middle, so its left, center, and right
+                positions automatically account for the navigation panel.
+            -->
+            <div class="content-row content-row--left">
+                <figure class="content-item">
+                    <img src="images/PurdueLogo.gif" alt="Example portfolio image">
+                    <figcaption>Example image beside text.</figcaption>
+                </figure>
+                <div class="content-item">
+                    <h3>Project Description</h3>
+                    <p>Place text, headings, code, or another embed beside an image by adding more content items to the row.</p>
+                </div>
+            </div>
+
+            <div class="content-row content-row--center">
+                <div class="content-item content-item--wide">
+                    <iframe class="steam-embed"
+                            src="https://store.steampowered.com/widget/5031770/"
+                            title="Steam game widget"
+                            frameborder="0"
+                            scrolling="no">
+                    </iframe>
+                </div>
+            </div>
+            
+
+
+            <!--Heading template, used across multiple pages-->
+
+    <div class="content-row content-row--center content-row--heading">
+        <div class="content-item">
+            <h3>Project Contributions:</h3>
+            <ul>
+                <li>3D Level design in Unity</li>
+                <li>Design Documentation</li>
+                <li>Worked alongside other designers and teams</li>
+                <li>Shipped on Steam.</li>
+            </ul>
+        </div>
+        <div class="content-item video-embed">
+            <iframe src="https://www.youtube.com/embed/aHkoK611_nM?si=w8fdM3mObRwWIp9p"
+                    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+    </div>
+
+    <div class="content-row content-row--center">
+        <div class="content-item content-item--wide">
+            <iframe class="steam-embed"
+                    src="https://store.steampowered.com/widget/5031770/"
+                    title="Steam game widget"
+                    frameborder="0"
+                    scrolling="no">
+            </iframe>
+        </div>
+    </div>
+
+    <hr />
+
+    <!-- End heading template -->
+
+
+
+
+
+
+    
+        </section>
+    </main>
+    <!--End main content-->
+
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,927 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* ////////////////////////////////////////////////
+    Theme colors - update these values to retheme the page
+///////////////////////////////////////////////// */
+:root {
+    --navigation-background: #141615;
+    --navigation-text: #ffffff;
+    --page-background: #000000;
+    --page-text: #ffffff;
+    --default-accent-blue: #2f8fe8;
+    --accent-blue: var(--default-accent-blue);
+    
+    --page-background-image: none;
+    --page-background-opacity: 0;
+    --button-background: #151c24;
+    --navigation-link-font: Arial, Helvetica, sans-serif;
+    --navigation-link-size: 16px;
+    --navigation-link-spacing: 12px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    padding: 0;
+}
+
+body {
+    background-color: var(--page-background);
+    color: var(--page-text);
+    font-family: Arial, Helvetica, sans-serif;
+    isolation: isolate;
+    position: relative;
+    --accent-blue: var(--page-accent, var(--default-accent-blue));
+    --accent-shadow: color-mix(in srgb, var(--accent-blue) 20%, #000000 20%);
+}
+
+#pageBackground {
+    background-image: var(--page-background-image);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    inset: 0;
+    opacity: var(--page-background-opacity);
+    pointer-events: none;
+    position: fixed;
+    width: 100vw;
+    z-index: 0;
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* ////////////////////////////////////////////////
+    Main page regions
+///////////////////////////////////////////////// */
+
+#left {
+    background-color: var(--navigation-background);
+    color: var(--navigation-text);
+    height: auto;
+    left: 0;
+    overflow: visible;
+    padding: 10px 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+#middle {
+    background-color: transparent;
+    color: var(--page-text);
+    min-height: 100vh;
+    padding: 15px;
+    padding-top: 115px;
+    position: relative;
+    width: 100%;
+    line-height: 1.5;
+}
+
+#middle > * {
+    max-width: 100%;
+}
+
+#middle section {
+    margin-bottom: 2rem;
+}
+
+#nav {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+h1 {
+    color: var(--page-text);
+    font-size: 50px;
+    margin: 5px 0 0 0;
+    text-align: center;
+}
+
+h3 {
+    color: var(--navigation-text);
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+    font-size: 20px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#backToTop {
+    background-color: var(--button-background);
+    border: 2px solid var(--accent-blue);
+    border-radius: 6px;
+    color: var(--navigation-text);
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+    flex: 0 0 auto;
+    width: auto;
+    margin-top: 0;
+    order: 3;
+}
+
+#backToTop:hover,
+#backToTop:focus-visible {
+    background-color: var(--accent-blue);
+    color: #000000;
+    outline: 3px solid var(--accent-blue);
+    outline-offset: 2px;
+}
+
+#navContent {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    gap: 25px;
+    order: 1;
+    min-width: 0;
+    overflow: visible;
+}
+
+#navContent:not(.open) {
+    display: none;
+}
+
+#nav .nav-title {
+    color: var(--accent-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    text-decoration: none;
+    padding: 0;
+}
+
+#nav .nav-title:hover,
+#nav .nav-title:focus-visible {
+    color: var(--accent-blue);
+}
+
+#nav h3 {
+    color: var(--navigation-text);
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+#navContent > ul {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 16px;
+    margin: 0;
+}
+
+#nav li {
+    position: relative;
+    font-family: var(--navigation-link-font);
+    font-size: var(--navigation-link-size);
+    margin-bottom: 0;
+}
+
+#nav .nav-submenu-toggle {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    color: var(--navigation-text);
+    font-family: var(--navigation-link-font);
+    font-size: var(--navigation-link-size);
+    font-weight: normal;
+    padding: 0;
+}
+
+#nav .nav-submenu-toggle:hover,
+#nav .nav-submenu-toggle:focus-visible,
+#nav .nav-submenu.is-open > .nav-submenu-toggle {
+    color: var(--accent-blue);
+    outline: none;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+}
+
+#nav .nav-submenu-list {
+    background-color: var(--navigation-background);
+    border: 1px solid var(--accent-blue);
+    display: block;
+    min-width: 100%;
+    padding: 10px;
+    position: absolute;
+    left: 0;
+    top: calc(100% + 17px);
+    width: max-content;
+    z-index: 11;
+    animation: slideDown 0.3s ease-out forwards;
+}
+
+#nav .nav-submenu-list.closing {
+    animation: slideUp 0.3s ease-in forwards;
+}
+
+#nav .nav-submenu-list[hidden] {
+    display: none;
+}
+
+#nav .nav-submenu-list li {
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+
+#nav .nav-submenu-list li:last-child {
+    margin-bottom: 0;
+}
+
+#nav .nav-link {
+    color: var(--navigation-text);
+    text-decoration: none;
+}
+
+#nav .nav-link:hover,
+#nav .nav-link:focus-visible,
+#nav .nav-link[aria-current="page"] {
+    color: var(--accent-blue);
+}
+
+#nav .nav-logo {
+    display: block;
+    height: 75px;
+    width: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+#nav .nav-title:hover #nav-logo,
+#nav .nav-title:focus-visible #nav-logo {
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
+}
+
+/* ////////////////////////////////////////////////
+    Content positioning utilities
+///////////////////////////////////////////////// */
+
+#middle .content-row {
+    align-items: flex-start;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+#middle .content-row--left {
+    justify-content: flex-start;
+}
+
+#middle .content-row--center {
+    justify-content: center;
+}
+
+#middle .content-row--right {
+    justify-content: flex-end;
+}
+
+#middle .content-item {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+#middle .content-item p {
+    margin: 0;
+}
+
+#middle .content-item > p {
+    margin: 0 0 1rem;
+    text-indent: 1.5em;
+}
+
+#middle .content-item h2,
+#middle .content-item h3 {
+    margin-top: 0;
+}
+
+#middle section > .content-item:only-child {
+    flex-basis: 100%;
+    max-width: 100%;
+}
+
+#middle .content-row > .content-item:only-child:not(.content-item--wide) {
+    flex-basis: 100%;
+    max-width: 100%;
+}
+
+#middle .content-item--wide {
+    flex: 0 1 646px;
+    max-width: 646px;
+}
+
+#middle .content-item--full {
+    flex-basis: 100%;
+    max-width: 100%;
+}
+
+#middle .content-row--heading {
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+#middle .content-row--heading .content-item:first-child {
+    flex: 0 1 30rem;
+}
+
+#middle .content-row--heading ul {
+    list-style: disc;
+    margin: 0.75rem 0 0;
+    padding-left: 1.5rem;
+}
+
+#middle .content-row--heading ul ul {
+    list-style: circle;
+    margin: 0.35rem 0 0;
+    padding-left: 1.5rem;
+}
+
+#middle .content-row--heading li {
+    margin-bottom: 0.4rem;
+}
+
+#middle .content-row--heading li:last-child {
+    margin-bottom: 0;
+}
+
+#middle .content-item ul {
+    list-style: disc;
+    margin: 0 0 1rem;
+    padding-left: 1.5rem;
+}
+
+#middle .content-item ul ul {
+    list-style: circle;
+    margin: 0.35rem 0 0;
+}
+
+#middle img,
+#middle video,
+#middle iframe,
+#middle embed,
+#middle object {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+
+/* ////////////////////////////////////////////////
+    Annual presentation header
+///////////////////////////////////////////////// */
+
+#middle .annual-header {
+    margin: 0 auto 3rem;
+    max-width: 1000px;
+    text-align: center;
+}
+
+#middle .annual-header h1 {
+    color: var(--page-text);
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    margin: 0;
+}
+
+#middle .annual-logo {
+    display: block;
+    height: auto;
+    margin: 0 auto;
+    max-height: none;
+    max-width: 100%;
+    width: 760px;
+}
+
+#middle .annual-subtitle {
+    color: var(--page-text);
+    font-size: 1.25rem;
+    font-style: italic;
+    font-weight: bold;
+    margin: 0.5rem 0 2.5rem;
+}
+
+#middle .annual-video {
+    aspect-ratio: 16 / 9;
+    background-color: var(--button-background);
+    border: 4px solid var(--accent-blue);
+    border-radius: 3rem;
+    margin: 0 auto 2rem;
+    max-width: 900px;
+    overflow: hidden;
+}
+
+#middle .annual-video iframe {
+    border: 0;
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
+#middle .annual-description {
+    background-color: rgba(0, 0, 0, 0.72);
+    border-radius: 0.75rem;
+    margin: 0 auto;
+    max-width: 850px;
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+}
+
+#middle .annual-description p {
+    margin: 0;
+}
+
+/* ////////////////////////////////////////////////
+    Award category component
+///////////////////////////////////////////////// */
+
+#middle .award-category {
+    background-color: rgba(0, 0, 0, 0.72);
+    border: 3px solid var(--accent-blue);
+    margin: 0 auto 2rem;
+    max-width: 1250px;
+    padding: 1.5rem;
+}
+
+#middle .award-category-header {
+    align-items: center;
+    flex: 0 0 auto;
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+#middle .award-category-header h2 {
+    color: var(--accent-blue);
+    flex: 0 0 auto;
+    display: flex;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1;
+    margin: 0;
+}
+
+#middle .award-category-header p {
+    border-left: 4px solid var(--accent-blue);
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+#middle .award-nominees {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+#middle .award-nominee {
+    min-width: 0;
+    text-align: center;
+}
+
+#middle .award-nominee h3 {
+    color: var(--page-text);
+    font-size: 1.1rem;
+    margin: 0 0 0.5rem;
+}
+
+#middle .award-media {
+    aspect-ratio: 16 / 9;
+    background-color: var(--button-background);
+    border: 3px solid var(--page-text);
+    color: var(--page-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    text-decoration: none;
+}
+
+#middle .award-media img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+#middle .award-media--video {
+    padding: 1rem;
+}
+
+#middle .award-media--embed {
+    padding: 0;
+}
+
+#middle .award-media--embed iframe {
+    border: 0;
+    height: 100%;
+    width: 100%;
+}
+
+#middle .award-media--video:hover,
+#middle .award-media--video:focus-visible {
+    background-color: var(--accent-blue);
+    color: #000000;
+}
+
+#middle .award-nominee--winner .award-media {
+    border-color: var(--accent-blue);
+    border-width: 5px;
+    overflow: visible;
+}
+
+#middle .winner-badge {
+    align-items: center;
+    background-color: var(--accent-blue);
+    border: 3px solid var(--page-text);
+    border-radius: 50%;
+    bottom: -16px;
+    color: #000000;
+    display: flex;
+    font-size: 1.5rem;
+    height: 42px;
+    justify-content: center;
+    left: -12px;
+    position: absolute;
+    width: 42px;
+    z-index: 1;
+}
+
+#middle .winner-label {
+    color: var(--accent-blue);
+    font-weight: bold;
+    margin: 1rem 0 0;
+    text-transform: uppercase;
+}
+
+/* ////////////////////////////////////////////////
+    Game of the Year Carousel Component
+///////////////////////////////////////////////// */
+
+#middle .game-of-year {
+    background-color: rgba(0, 0, 0, 0.72);
+    border: 4px solid var(--accent-blue);
+    margin: 0 auto 2rem;
+    max-width: 1200px;
+    padding: 2rem;
+}
+
+#middle .game-of-year-header {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+#middle .game-of-year-header h2 {
+    color: var(--accent-blue);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 0;
+}
+
+#middle .game-of-year-bubbles {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    flex-wrap: wrap;
+}
+
+#middle .game-bubble {
+    background-color: var(--accent-shadow);
+    border: 3px solid var(--accent-blue);
+    border-radius: 50%;
+    cursor: pointer;
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    transition: all 0.1s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: var(--accent-blue);
+    font-weight: bold;
+    box-shadow: 0 0 0 0 var(--accent-blue);
+}
+
+#middle .game-bubble:hover,
+#middle .game-bubble:focus-visible {
+    box-shadow: 0 0 0 6px var(--accent-shadow);
+}
+
+#middle .game-bubble.active {
+    background-color: var(--accent-blue);
+    color: #000000;
+}
+
+#middle .game-of-year-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+}
+
+#middle .game-nav-arrow {
+    background-color: var(--accent-blue);
+    border: 0;
+    border-radius: 50%;
+    color: #000000;
+    cursor: pointer;
+    font-size: 28px;
+    font-weight: bold;
+    height: 60px;
+    width: 60px;
+    padding: 0;
+    flex-shrink: 0;
+    transition: all 0.1s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+#middle .game-nav-arrow:hover,
+#middle .game-nav-arrow:focus-visible {
+    transform: scale(1.1);
+    outline: 3px solid var(--page-text);
+    outline-offset: 2px;
+}
+
+#middle .game-nav-arrow.left {
+    order: 0;
+}
+
+#middle .game-nav-arrow.right {
+    order: 2;
+}
+
+#middle .game-carousel-window {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    order: 1;
+}
+
+#middle .game-carousel-track {
+    display: flex;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#middle .game-carousel-slide {
+    flex: 0 0 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    min-width: 0;
+}
+
+#middle .game-slide-image {
+    aspect-ratio: 4 / 3;
+    background-color: var(--button-background);
+    border: 3px solid var(--page-text);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#middle .game-slide-image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#middle .game-slide-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#middle .game-slide-title {
+    color: var(--accent-blue);
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin: 0;
+    line-height: 1;
+}
+
+#middle .game-slide-award {
+    color: var(--page-text);
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+#middle .game-slide-description {
+    color: var(--page-text);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ////////////////////////////////////////////////
+    SkeleDash Game Container
+///////////////////////////////////////////////// */
+
+#middle .game-container {
+    background-color: rgba(0, 0, 0, 0.72);
+    border: 4px solid var(--accent-blue);
+    margin: 0 auto 2rem;
+    max-width: 1000px;
+    padding: 2rem;
+    text-align: center;
+}
+
+#middle .game-container h2 {
+    color: var(--accent-blue);
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0 0 1.5rem;
+}
+
+#middle .game-wrapper {
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    border: 2px solid var(--page-text);
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+#middle #gameCanvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ////////////////////////////////////////////////
+    Responsive Design
+///////////////////////////////////////////////// */
+
+@media screen and (max-width: 900px) {
+    #middle {
+        padding-top: 150px;
+    }
+
+    #navContent {
+        flex-basis: 100%;
+        order: 1;
+    }
+
+    #backToTop {
+        margin-left: auto;
+        order: 2;
+    }
+
+    #middle .content-item,
+    #middle .content-item--wide {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #left {
+        padding: 10px;
+    }
+
+    #middle {
+        padding-top: 105px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    #nav {
+        gap: 10px;
+    }
+
+    #navContent {
+        flex-wrap: wrap;
+        gap: 12px;
+        overflow: visible;
+    }
+
+    #navContent > ul {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #nav .nav-submenu-list {
+        top: calc(100% + 10px);
+    }
+
+    #middle .award-category-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    #middle .award-category-header p {
+        border-left: 0;
+        border-top: 3px solid var(--accent-blue);
+        padding-left: 0;
+        padding-top: 1rem;
+    }
+
+    #middle .annual-video {
+        border-radius: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #middle .game-carousel-slide {
+        grid-template-columns: 1fr;
+    }
+
+    #middle .game-of-year-container {
+        gap: 1rem;
+    }
+
+    #middle .game-nav-arrow {
+        height: 50px;
+        width: 50px;
+        font-size: 24px;
+    }
+
+    #middle .game-bubble {
+        height: 42px;
+        width: 42px;
+        font-size: 11px;
+    }
+
+    #middle .game-of-year {
+        padding: 1.5rem;
+    }
+
+    #middle .game-container {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #middle {
+        min-height: 0;
+    }
+
+    #middle .game-of-year-bubbles {
+        gap: 0.75rem;
+    }
+
+    #middle .game-bubble {
+        height: 38px;
+        width: 38px;
+        font-size: 10px;
+    }
+
+    #middle .game-nav-arrow {
+        height: 45px;
+        width: 45px;
+        font-size: 20px;
+    }
+
+    #middle .game-carousel-slide {
+        gap: 1rem;
+    }
+}
+
+

@@ -1,0 +1,61 @@
+﻿<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Read Me</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+</head>
+
+<body>
+    <div id="top"></div>
+    <div id="left"></div>
+
+
+    <!-- Main Content-->
+    <main id="middle">
+        <section class="portfolio-section" id="about">
+            <h2>Read Me</h2>
+            <p>
+                I used ai throughout the creation of this website to help me evaluate how I was doing things, make improvement, and help me understand parts of html/js/css better. 
+            </p>
+            <p>For instance, I implemented the media gallery on the content pages myself mostly by recreating what we did in assig05 and making changes to fit my own stylings. But when I went to go and 
+            do the same thing for the image selection from assign 03, I realize that all the CSS and javascript was basically inline. I thought this was really clunky and would make it hard to reuse. So I asked
+            copilot to help me break up the files, adding the CSS to my own CSS file and creating a new javascript file. This helped save me time as I was already familar with concepts like that from Assign05 and didn't think I needed
+            to do it all over again. I was still able to make my own improvements afterwards.'</p>
+
+            <p>I also used ai to help me add a few small flurishes, such as the back to top button because I thought it'd be nice to have on a site like this. Creating classes for all the embeds I have was also something I had ai do since I thought
+            it could get it done more exactly than I could.'</p>
+
+            <p>Overall with this project I felt AI helped me speed up my work flow significant, espiecally as I directed it to give me easy handles to modify CSS. I think it can be a valuable tool to help you do small pieces of a project, but that
+            it really falls apart when trying to do large refactors or emptying to have it do everything for you.</p>
+            
+      
+        </section>
+    </main>
+    <!--End main content-->
+
+
+    <!--Boilerplate code for the banner and navigation. Change banner on a per page basis. Change 
+        Navigation content in navigationContent.js instead-->
+    <div id="banner">
+        <h1>Jasen Speaker - Game Designer</h1>
+    </div>
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="navToggle" aria-expanded="true" aria-controls="navContent">
+            Hide Navigation
+        </button>
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

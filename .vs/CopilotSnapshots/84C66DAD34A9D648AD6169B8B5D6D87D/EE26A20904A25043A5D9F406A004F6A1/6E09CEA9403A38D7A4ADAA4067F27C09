@@ -1,0 +1,44 @@
+﻿// JavaScript Document
+
+//wait until the HTML document has been completely loaded
+document.addEventListener("DOMContentLoaded", function(){
+    var top = document.querySelector("#top");                      //retrieve the top page region
+    var left = document.querySelector("#left");                    //retrieve the left page region
+    var banner = document.querySelector("#banner");                //retrieve the banner content
+    var nav = document.querySelector("#nav");                      //retrieve the topic navigation
+    var navToggle = document.querySelector("#navToggle");          //retrieve the navigation toggle
+    var navContent = document.querySelector("#navContent");        //retrieve the collapsible navigation content
+    var backToTop = document.querySelector("#backToTop");          //retrieve the back-to-top button
+
+    navContent.innerHTML = navigationContent;                       //load the shared navigation content
+
+    var currentPage = window.location.pathname.split("/").pop() || "index.html";
+    navContent.querySelectorAll("[data-page]").forEach(function(link){
+        if( currentPage !== "index.html" &&
+            link.getAttribute("data-page") === currentPage )
+        {
+            link.setAttribute("aria-current", "page");
+        }
+    });
+
+    navToggle.addEventListener("click", function(){
+        var navigationIsOpen = !left.classList.toggle("nav-collapsed");
+        document.body.classList.toggle("nav-collapsed", !navigationIsOpen);
+
+        navToggle.setAttribute("aria-expanded", navigationIsOpen);
+        navContent.setAttribute("aria-hidden", !navigationIsOpen);
+    });
+
+    backToTop.addEventListener("click", function(){
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+
+    //Place Content
+
+    top.appendChild(banner);        //place the banner content in the top region
+    left.appendChild(nav);           //place the topic navigation in the left region
+
+});

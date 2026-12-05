@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2024 JustJasen Jaccolades</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+</head>
+
+<body style="--page-accent: #0081de; --page-background-image: url('images/2024/2024BackgroundPicture.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/2024/2024BackgroundPicture.png'); opacity: 0.25;"></div>
+    <div id="left"></div>
+
+    <!-- Header-->
+    <main id="middle">
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <img class="annual-logo" src="images/2024/Jaccolades4logoearly.png" alt="Jaccolades 2025">
+            </h1>
+            <p class="annual-subtitle">Done LIVE</p>
+
+            <div class="annual-video">
+                <iframe src="https://www.youtube.com/embed/omaWFUSxyJ0?si=ouYyi5kmIIt_HJax"
+                        title="Jaccolades 2025 presentation"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+
+            <div class="annual-description">
+                <p>After three grueling years of putting on shows, Jasen does something a little more lowkey and does this entire Jaccolades presentation LIVE!</p>
+            </div>
+        </section>
+
+        <!-- End Header-->
+        <!-- Main Content-->
+        <!-- Award Categories Container -->
+        <div id="awardCategory-bestStreamMoment"></div>
+
+        <!-- Game of the Year Component -->
+        <section class="game-of-year" aria-labelledby="gameOfYear-title">
+            <div id="gameOfYear-container"></div>
+        </section>
+    </main>
+
+
+    <!--put first nominee back here when you have the time-->
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestVideoData = {
+            title: 'Best Video',
+            description: 'The best video Jasen released this year.',
+            nominees: [
+                {
+                    title: 'Super Mario 64 but the levels are Randomly Generated',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/4alKk_fEjG0?si=FxANf7_dNqj-WBNx',
+                    
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Great Plateau VS Great Sky Island',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/SSbIQRXqg5Y?si=u5IncugTLZY1zf2o',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'New Super Mario bros DS - Tarnished by Time',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/obGqC6DgsEw?si=voJEH4CbeJD6LDMY',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'What YOU Missed about Alarmo',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/l_2e2pHggN0?si=rrkp_OXpVwMorX31',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'Mario Hoops 3 on 3 retrospective',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/Wi8FgdvnVZI?si=WePfhrCj_PUyyt7D',
+                    mediaTitle: 'Nominee Five',
+                    isWinner: true
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestVideoData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestThumbnailData = {
+            title: 'Best Thumbnail',
+            description: 'The thumbnail with the best graphic design.',
+            nominees: [
+                {
+                    title: 'New Super Mario Bros DS - Tarnished by Time',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NSMBTarnishedThumb.png',
+                    
+                    mediaTitle: 'nominee one',
+                    isWinner: true
+                },
+                {
+                    title: 'All of Breath of the Wild without Teleporting',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NoTeleportFullThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Did Mario 64 DS Improve the Stages',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/MarioLevelComparisonThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Mario Hoops 3 on 3 retrospective',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/mariohoopsthumb.png',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: 'Mario 64 Coop Deluxe - LIVE',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestThumbnailData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestNewsData = {
+            title: 'Best Video to make the News',
+            description: 'The best video which was featured on a media outlet.',
+            nominees: [
+                {
+                    title: 'BOTW but its on DS',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/YHG9ujR-Ew0?si=VVE9u5faEJ5mZ9GV',
+                    mediaTitle: 'nominee one',
+
+                },
+                {
+                    title: 'Randomized Mario 64 Levels',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/4alKk_fEjG0?si=FxANf7_dNqj-WBNx',
+                    mediaTitle: 'Nominee Two',
+                    isWinner: true
+                },
+
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestNewsData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestModData = {
+            title: 'Best Mod',
+            description: 'The mod which helped the community the most.',
+            nominees: [
+                {
+                    title: 'Brent',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/brent.jpg',
+                    mediaTitle: 'nominee one',
+                    isWinner: true
+                },
+                {
+                    title: 'Nightbot',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/nightbot.png',
+                    mediaTitle: 'Nominee Two',
+
+                },
+
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestModData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        //joke is that category name is long but because of bug reduced it for now
+        const bestBrentData = {
+            title: 'Best Game Gifted by Brent',
+            description: '',
+            nominees: [
+                {
+                    title: 'SJ-19 Learns to Love',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/sj19.jpg',
+                    mediaTitle: 'nominee one',
+
+                },
+                {
+                    title: 'Animal Well',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/animalwell.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Sonic Frontiers',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/frontiers.jpg',
+                    mediaTitle: 'Nominee Two',
+                    isWinner: true
+                },
+                {
+                    title: 'Squirrel With a Gun',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/squriel.jpg',
+                    mediaTitle: 'nominee three',
+
+
+                },
+
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestBrentData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestChatData = {
+            title: 'Best Chat Message',
+            description: 'The best viewer contribution of the year.',
+            nominees: [
+                {
+                    title: '99% of jasens Stop',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/99quit.jpg',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'COACHES DONT PLAY',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/coaches.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Youre probably seeing another viewer',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/anotherviewer.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'This is Hyrule 100 years before',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/hyrule100.jpg',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'God Damn Joke of a Streamer',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/jokeof.png',
+                    mediaTitle: 'nominee three',
+
+                },
+
+                {
+                    title: 'True Seething Rage',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/rage.jpg',
+                    mediaTitle: 'nominee three',
+                    isWinner: true
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestChatData);
+        });
+
+    </script>
+
+    <!--put other categories back here when you have time-->
+
+
+
+    <!--Game of the year section-->
+
+
+    <script src="js/gameOfYear.js" defer></script>
+    <script>
+        // Data for the Game of the Year carousel
+        const gameOfYearData = [
+            {
+                title: 'UFO 50',
+                award: 'Games of the Year',
+                image: 'images/2024/UFO50.jpg',
+                description: 'A collection of 50 games, each with completely brilliant game design (and Combatants). This collection gets straight to the heart of game design and why we find it fun to play games. Jasen was absolutely smitten.'
+            },
+            {
+                title: 'Crow Country',
+                award: 'Game of the Year, singular',
+                image: 'images/2024/crowcountry.jpg',
+                description: 'A 5 hour survival horror masterpiece with remarkable pacing, lovable characters, great puzzles, and a shocking story. If this game wasn\'t against a hoard of NES games it\'d easily be the Game of the Year. Its ending will leave you wondering for days.'
+            },
+            {
+                title: 'Mario Builder 64',
+                award: 'Most Innovative',
+                image: 'images/2024/mariobuilder.jpg',
+                description: 'Proof that a three dimensional mario maker game could be made whilst still remaining a fun and easy to use tool. Absolute brilliance in the M64 fan game space and its fun to create levels with.'
+            },
+            {
+                title: 'Sonic X Shadow Generations',
+                award: 'Best Remaster',
+                image: 'images/2024/shadow.jpg',
+                description: 'The true culmination of the Boost Formula, with levels that entirely stick to either 3D or 2D, allowing each to stand out even more. A reminder that Shadow the Hedgehog is cool as hell. Platforming Brilliance'
+            },
+            {
+                title: 'Astro Bot',
+                award: 'Best Feel Good Game',
+                image: 'images/2024/astrobot.jpg',
+                description: 'The best game on PS5 to date, Astro Bot uses its processing power to the fullest by always filling the screen with amazing effects. Levels are tightly designed, and collecting different characters to fill the hub world is satisfing.'
+            }
+        ];
+
+        // Initialize Game of the Year carousel
+        document.addEventListener('DOMContentLoaded', function () {
+            generateGameOfYear('gameOfYear', gameOfYearData);
+        });
+    </script>
+
+
+
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

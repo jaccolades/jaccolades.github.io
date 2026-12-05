@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The JustJasen Jaccolades</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+
+    <style>
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1.4s ease-in forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+    
+</head>
+
+<body style="--page-accent: #ffdfdf; --page-background-image: url('images/Checkerboardbackground2.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/Checkerboardbackground2.png'); opacity: 0.1;"></div>
+    <div id="left"></div>
+
+
+
+    <!-- Header-->
+    <main id="middle">
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <img class="fade-in" src="images/JaccoladesLogoGeneric.png" alt="Jaccolades">
+            </h1>
+            <p class="annual-subtitle">The Youtube Award Show of the Year</p>
+
+            
+
+            <div class="annual-description">
+                <p>Everyone's favorite joke of a streamer is BACK with another exciting event. Take a look around the site to learn more about the Jaccolades, past, present, and future!'</p>
+            </div>
+        </section>
+
+        <!-- End Header-->
+        <!-- Main Content-->
+        <!-- Award Categories Container -->
+        
+    </main>
+    <!--Nav dont delete-->
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

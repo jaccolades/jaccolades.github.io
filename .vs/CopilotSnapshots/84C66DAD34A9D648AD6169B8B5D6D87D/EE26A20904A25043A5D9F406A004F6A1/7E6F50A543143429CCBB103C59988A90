@@ -1,0 +1,17 @@
+﻿const navigationContent = `
+    <a class="nav-title" href="index.html">JustJasen Jaccolades</a>
+
+    
+    <ul>
+        <li><a class="nav-link" href="deimos.html" data-page="deimos.html">Project: Deimos</a></li>
+    </ul>
+
+    
+
+    
+    <ul>
+        <li><a class="nav-link" href="aboutme.html" data-page="aboutme.html">About Me</a></li>
+        <li><a class="nav-link" href="readme.html" data-page="readme.html">Read Me</a></li>
+
+    </ul>
+`;

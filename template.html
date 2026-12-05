@@ -1,0 +1,157 @@
+<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2025 JustJasen Jaccolades</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+    
+</head>
+
+<body style="--page-accent: #4cff00; --page-background-image: url('images/2025/spaceBackground.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/2025/spaceBackground.png'); opacity: 0.25;"></div>
+    <div id="left"></div>
+
+
+
+    <!-- Header-->
+    <main id="middle">
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <img class="annual-logo" src="images/2025/Jaccolades5logothin.png" alt="Jaccolades 2025">
+            </h1>
+            <p class="annual-subtitle">We Go To Space</p>
+
+            <div class="annual-video">
+                <iframe src="https://www.youtube.com/embed/2Fiz0w2L4Sc?si=3M9DiIsVHvF2JSZM"
+                        title="Jaccolades 2025 presentation"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+
+            <div class="annual-description">
+                <p>In an effort to keep the Jaccolades safe from interruptions, Jasen goes to space. This quickly goes wrong as his spacecraft immediately begins malfunctioning. Can he figure out who caused this?</p>
+            </div>
+        </section>
+
+        <!-- End Header-->
+        <!-- Main Content-->
+        <!-- Award Categories Container -->
+        <div id="awardCategory-bestStreamMoment"></div>
+
+        <!-- Game of the Year Component -->
+        <section class="game-of-year" aria-labelledby="gameOfYear-title">
+            <div id="gameOfYear-container"></div>
+        </section>
+    </main>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestStreamMomentData = {
+            title: 'Best Stream Moment',
+            description: 'The absolute best moment to happen on stream all year.',
+            nominees: [
+                {
+                    title: 'Nominee One',
+                    mediaType: 'linked-image',
+                    imageUrl: 'images/deimos/deimosimage1.jpg',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Nominee Two',
+                    mediaType: 'video-link',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Nominee Three',
+                    mediaType: 'image',
+                    imageUrl: 'images/deimos/deimosimage2.jpg',
+                    mediaTitle: 'nominee three',
+                    isWinner: true
+                },
+                {
+                    title: 'Nominee Four',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/aHkoK611_nM',
+                    mediaTitle: 'Nominee four video'
+                },
+                {
+                    title: 'Nominee Five',
+                    mediaType: 'video-link',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'Nominee Five'
+                }
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestStreamMomentData);
+        });
+
+    </script>
+
+
+    <script src="js/gameOfYear.js" defer></script>
+    <script>
+        // Data for the Game of the Year carousel
+        const gameOfYearData = [
+            {
+                title: 'Elden Ring',
+                award: 'Game of the Year',
+                image: 'images/deimos/deimosimage1.jpg',
+                description: 'An expansive open-world action RPG that redefines the genre. With its intricate level design and challenging combat, Elden Ring stands as a masterpiece of interactive storytelling and gameplay innovation.'
+            },
+            {
+                title: 'Baldur\'s Gate 3',
+                award: 'Best Story',
+                image: 'images/deimos/deimosimage2.jpg',
+                description: 'A landmark achievement in computer RPGs that brings tabletop storytelling to life. With thousands of meaningful choices and incredible depth, it sets a new standard for narrative-driven games.'
+            },
+            {
+                title: 'Palworld',
+                award: 'Most Innovative',
+                image: 'images/2025/game3.jpg',
+                description: 'A fresh take on creature collection that blends survival elements with creature mechanics. Its unique approach and engaging gameplay make it a standout title in an increasingly crowded genre.'
+            },
+            {
+                title: 'Final Fantasy VII Rebirth',
+                award: 'Best Graphics',
+                image: 'images/2025/game4.jpg',
+                description: 'A stunning visual achievement that brings the world of Midgar to life with unprecedented detail. The reimagined story delivers emotional depth while respecting the legacy of the original.'
+            },
+            {
+                title: 'Metaphor: ReFantazio',
+                award: 'Best Soundtrack',
+                image: 'images/2025/game5.jpg',
+                description: 'An enchanting JRPG with phenomenal music composition and stylish presentation. The game combines exceptional soundtrack design with engaging gameplay to create an unforgettable experience.'
+            }
+        ];
+
+        // Initialize Game of the Year carousel
+        document.addEventListener('DOMContentLoaded', function () {
+            generateGameOfYear('gameOfYear', gameOfYearData);
+        });
+    </script>
+
+    <!--Nav dont delete-->
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2025 JustJasen Jaccolades</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+
+
+</head>
+
+<body style="--page-accent: #be0000; --page-background-image: url('images/2025/spaceBackground.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/2025/spaceBackground.png'); opacity: 0.25;"></div>
+    <div id="left"></div>
+
+    <!-- Header-->
+    <main id="middle">
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <img class="annual-logo" src="images/2025/Jaccolades5logothin.png" alt="Jaccolades 2025">
+            </h1>
+            <p class="annual-subtitle">We Go To Space</p>
+
+            <div class="annual-video">
+                <iframe src="https://www.youtube.com/embed/2Fiz0w2L4Sc?si=3M9DiIsVHvF2JSZM"
+                        title="Jaccolades 2025 presentation"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+
+            <div class="annual-description">
+                <p>In an effort to keep the Jaccolades safe from interruptions, Jasen goes to space. This quickly goes wrong as his spacecraft immediately begins malfunctioning. Can he figure out who caused this?</p>
+            </div>
+        </section>
+
+        <!-- End Header-->
+        <!-- Main Content-->
+        <!-- Award Categories Container -->
+        <div id="awardCategory-bestStreamMoment"></div>
+
+        <!-- Game of the Year Component -->
+        <section class="game-of-year" aria-labelledby="gameOfYear-title">
+            <div id="gameOfYear-container"></div>
+        </section>
+    </main>
+
+
+    
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestChatData = {
+            title: 'Best Chat Message',
+            description: 'The best viewer contribution of the year.',
+            nominees: [
+                {
+                    title: 'Low Taper Fade',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/lowtaper.png',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Bread!',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/bread.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'REDACTED',
+                    mediaType: 'images',
+                    imageUrl: 'image/2025/redacted.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Why do you have to keep making me think about Wario like that',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/mountwario.png',
+                    mediaTitle: 'nominee three',
+                    isWinner: true
+
+                },
+
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestChatData);
+        });
+
+    </script>
+
+    <!--reinsert let me rephrase here later-->
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        //bug where if text is long enough it starts to go out of box, fix later just reduced title length for now
+        const bigDisappointmentData = {
+            title: 'Biggest Disappointment',
+            description: 'The biggest disappointment of the year in the sector of entertainment.',
+            nominees: [
+                {
+                    title: 'The Price of RAM',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/ram.jpg',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'The Price of Consoles',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/ps5pro.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'The Prices of GPUs',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/gpu.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'The Price of Video Games',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/80.jpg',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: 'Metroid Prime 4',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/prime4.jpg',
+                    mediaTitle: 'Nominee four video',
+                    isWinner: true
+
+                },
+                {
+                    title: 'JustJasens upload schedule',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/tumble.jpg',
+                    mediaTitle: 'Nominee four video',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bigDisappointmentData);
+        });
+
+    </script>
+
+
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestStreamData = {
+            title: 'Best Stream Moment',
+            description: 'The absolute best moment to happen on stream all year.',
+            nominees: [
+                {
+                    title: 'Smash Notifications',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/C5krZuDPzkU?si=5xDEJBg3qe89RE0-',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Silksong Dilusions',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/Bm0auBnEeGM?si=fdQXCc0ptE7mPxcQ',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Miku Singing',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/xd8lbphF9Fw?si=JBVSElCCbJkcOZMz',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'LOATHE',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/X7XB8zfksjU?si=z7ne5HaQ_5ua0Y0x',
+                    mediaTitle: 'Nominee four video',
+                    isWinner: true
+                },
+                {
+                    title: 'Galaxy 2 information DVD',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/AHdVVj0GNkk?si=bjb4EKiqLaRxEgpq',
+                    mediaTitle: 'Nominee Five'
+                }
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestStreamData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestVideoData = {
+            title: 'Best Video',
+            description: 'The best video Jasen released this year.',
+            nominees: [
+                {
+                    title: 'Wanderstop Early Access',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/6I0LygiTjv8?si=yIknIB2oikFsd6_U',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'The Open Design of Bowsers Fury',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/b8YBeK2IQWI?si=uYlIOGzWLbtsf9Ui',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'How much would Chibi-Robo raise your electric bill',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/-eXRNbeVS_M?si=zLVKVrMc-xAXLFGz',
+                    mediaTitle: 'nominee three',
+                    isWinner: true
+
+                },
+                {
+                    title: 'Misc. A Tiny Tale Review',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/tS76UQwwARk?si=UJGCxjCkVxYGKaGF',
+                    mediaTitle: 'Nominee four video',
+                    
+                },
+                {
+                    title: 'Beating Mario Kart Tracks without touching the road',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/e5cSJYxQ2zo?si=NdSDuVqvDJzqAjSt',
+                    mediaTitle: 'Nominee Five'
+                },
+                {
+                    title: 'Why Bug Hunter is Peak - UFO 50 Analysis',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/T4Y5_xShPJg?si=K9xFq8jTmkOhLZMX',
+                    mediaTitle: 'Nominee Five'
+                }
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestVideoData);
+        });
+
+    </script>
+
+
+
+
+
+
+
+    <!--Game of the year section-->
+
+
+    <script src="js/gameOfYear.js" defer></script>
+    <script>
+        // Data for the Game of the Year carousel
+        const gameOfYearData = [
+            {
+                title: 'Kirby Air Riders',
+                award: 'Game of the Year',
+                image: 'images/2025/kirby.jpg',
+                description: 'Despite what it looks like on stream, there is a method to the madness. The high thrill actions in this title are unmatched, and it is such a content complete experience that it makes other games seem empty. GOTY.'
+            },
+            {
+                title: 'Donkey Kong Bananza',
+                award: 'Best Destruction Simulator',
+                image: 'images/2025/donkey.jpg',
+                description: 'The thrill in this one comes from seeing the destruction pile up over time. A single punch doesn\'t destroy much terrain, but by the end of these levels you will look back on an absolute wasteland which you\'ve incidentally molded as your own.'
+            },
+            {
+                title: 'Deltarune Chapters 3&4',
+                award: 'Unfinished Masterpiece',
+                image: 'images/2025/deltarune.jpg',
+                description: 'The first game to reappear at the Jaccolades! Chapter 3 brings the wacky minigames and deep lore, whilst chapter 4 brings a level of gravitass and seriousness not known to the story previously. A dream continues to be built.'
+            },
+            {
+                title: 'Death Stranding 2',
+                award: 'Underrated AAA Somehow',
+                image: 'images/2025/deathstranding.jpg',
+                description: 'An immaculate monument to game development with cutting edge graphics and performances, amazing music, and engaging gameplay. People aren\'t big on this one, somehow. I think it\'s amazing. Keep on keepin on!'
+            },
+            {
+                title: 'Hollow Knight Silksong',
+                award: 'Best Combat',
+                image: 'images/2025/silksong.jpg',
+                description: 'A vast world with some of the most satisfying combat ever put into a video game. A deep challenge yet a deep reward. The best platforming sequence of the year. Good game.'
+            },
+            {
+                title: 'Deadeye Deepfake Simulacrum',
+                award: 'Most Underground',
+                image: 'images/2025/deepfake.jpg',
+                description: 'An immersive sim which demands you pay attention to everyone one of its mechanics. The hacking system is innovative and fun to learn. Swapping cameras is important for success..'
+            }
+        ];
+
+        // Initialize Game of the Year carousel
+        document.addEventListener('DOMContentLoaded', function () {
+            generateGameOfYear('gameOfYear', gameOfYearData);
+        });
+    </script>
+
+
+
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>

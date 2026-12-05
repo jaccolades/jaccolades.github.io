@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkeleDash Game</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #111;
+            
+            position: relative;
+        }
+
+        /* Your image anchored at the bottom */
+        #smoke-source {
+            position: absolute;
+            bottom: 0px;
+            left: 50%;
+            transform: translateX(-0%);
+            width: 120px;
+            z-index: 2;
+        }
+
+        /* Base smoke particle styling */
+        .smoke {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none; /* Lets users click through the smoke */
+            z-index: 1;
+            animation: riseAndFade linear forwards;
+        }
+
+        /* Keyframes use CSS variables passed in from JavaScript */
+        @keyframes riseAndFade {
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: var(--start-opacity);
+            }
+
+            100% {
+                transform: translate(var(--drift-x), calc(var(--rise-height) * -1)) scale(var(--end-scale));
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body style="--page-accent: #7e03a8; --page-background-image: url('images/2025/spaceBackground.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/2025/spaceBackground.png'); opacity: 0.25;"></div>
+    <div id="left"></div>
+
+    <!-- Header-->
+    <main id="middle">
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <!--<img class="annual-logo" src="images/2025/temp.png" alt="Skele Dash!">-->
+                Skele Dash!
+            </h1>
+            <div class="annual-description">
+                <p>Help Skele go and get a bean burrito! Or well, probably not because its an endless runner, but he doesn't know that! Use the up and down arrows to move up and down!</p>
+            </div>
+        </section>
+
+        <!-- Game Section -->
+        <section class="game-container" aria-labelledby="game-title">
+            <div class="game-wrapper">
+                <canvas id="gameCanvas" width="800" height="300"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/skeleDash.js" defer></script>
+
+    <!--Nav dont delete-->
+    <div id="nav">
+        <div id="navContent" class="open" aria-hidden="false"></div>
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <a href="TellMe.html">
+        <img id="smoke-source" src="images/blue.png" />
+    </a>
+
+
+
+    <script>
+        // ==========================================
+        // EASY SMOKE CONFIGURATION
+        // ==========================================
+        const smokeConfig = {
+            sourceId: 'smoke-source',      // ID of the image at the bottom
+            spawnInterval: 150,            // Milliseconds between new puffs (lower = thicker smoke)
+            minSize: 15,                   // Minimum starting circle diameter (px)
+            maxSize: 45,                   // Maximum starting circle diameter (px)
+            endScale: 2.5,                 // How much the circle grows before disappearing (2.5 = 250%)
+            minDuration: 3000,             // Fastest rise time (ms)
+            maxDuration: 6000,             // Slowest rise time (ms)
+            riseHeight: 200,               // How high the smoke floats before vanishing (px)
+            horizontalDrift: 80,           // Max left/right wind sway (px)
+            startOpacity: 0.4,             // Starting visibility (0.0 to 1.0)
+            blurAmount: '9px',             // Softness of the smoke edges
+            color: 'rgba(66, 135, 245, 1)'// Smoke color
+        };
+
+        function createSmokePuff() {
+            const source = document.getElementById(smokeConfig.sourceId);
+            if (!source) return;
+
+            const puff = document.createElement('div');
+            puff.classList.add('smoke');
+
+            // 1. Randomize size and duration
+            const size = Math.random() * (smokeConfig.maxSize - smokeConfig.minSize) + smokeConfig.minSize;
+            const duration = Math.random() * (smokeConfig.maxDuration - smokeConfig.minDuration) + smokeConfig.minDuration;
+
+            // 2. Randomize horizontal wind drift (-drift to +drift)
+            const driftX = (Math.random() - 0.5) * 2 * smokeConfig.horizontalDrift;
+
+            // 3. Find the top-center of your image
+            const rect = source.getBoundingClientRect();
+            const startX = rect.left + (rect.width / 2) - (size / 2);
+            const startY = rect.top; // Spawns at the top edge of the image
+
+            // 4. Apply styles and CSS variables
+            puff.style.width = `${size}px`;
+            puff.style.height = `${size}px`;
+            puff.style.left = `${startX}px`;
+            puff.style.top = `${startY}px`;
+            puff.style.backgroundColor = smokeConfig.color;
+            puff.style.filter = `blur(${smokeConfig.blurAmount})`;
+            puff.style.animationDuration = `${duration}ms`;
+
+            puff.style.setProperty('--start-opacity', smokeConfig.startOpacity);
+            puff.style.setProperty('--drift-x', `${driftX}px`);
+            puff.style.setProperty('--rise-height', `${smokeConfig.riseHeight}px`);
+            puff.style.setProperty('--end-scale', smokeConfig.endScale);
+
+            document.body.appendChild(puff);
+
+            // 5. Remove the element after its animation ends so the page never lags
+            setTimeout(() => {
+                puff.remove();
+            }, duration);
+        }
+
+        // Start generating smoke
+        setInterval(createSmokePuff, smokeConfig.spawnInterval);
+    </script>
+
+</body>
+</html>

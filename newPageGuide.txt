@@ -1,0 +1,4 @@
+1. Add all the content (obviously) 
+2. Ensure the correct javascript is linked at the top (namely the image Galleryes) 
+3. Remember to update the title at the top of the HTML so the browser will have a unique name 
+4. 

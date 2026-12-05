@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Responsive Design with JavaScript</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+    <script src="js/imageGallery.js" defer></script>
+</head>
+
+<body>
+    <div id="left"></div>
+
+
+    <!-- Main Content-->
+    <main id="middle">
+    
+
+    <hr />
+
+    <!-- End heading template -->
+
+
+
+
+
+
+    
+        </section>
+    </main>
+    <!--End main content-->
+
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>
