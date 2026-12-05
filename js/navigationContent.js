@@ -14,7 +14,6 @@ const navigationContent = `
             </ul>
         </li>
         <li><a class="nav-link" href="skeleDash.html" data-page="skeleDash.html">Skele Dash</a></li>
-        <li><a class="nav-link" href="tellme.html" data-page="tellme.html">Tell Me</a></li>
         <li><a class="nav-link" href="about.html" data-page="about.html">About</a></li>
         <li><a class="nav-link" href="readme.html" data-page="readme.html">Read Me</a></li>
     </ul>
