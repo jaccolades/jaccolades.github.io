@@ -1,5 +1,5 @@
 const navigationContent = `
-    <a class="nav-title" href="home.html">
+    <a class="nav-title" href="index.html">
         <img id="navLogo" class="nav-logo" src="images/JaccoladesLogoGeneric.png" alt="JustJasen Jaccolades">
     </a>
 
@@ -8,8 +8,9 @@ const navigationContent = `
         <li class="nav-submenu">
             <button class="nav-link nav-submenu-toggle" type="button" aria-expanded="false" aria-controls="yearsSubmenu">Past Years</button>
             <ul class="nav-submenu-list" id="yearsSubmenu" hidden>
-                <li><a class="nav-link" href="2024.html" data-page="2024.html">2024</a></li>
                 <li><a class="nav-link" href="2025.html" data-page="2025.html">2025</a></li>
+                <li><a class="nav-link" href="2024.html" data-page="2024.html">2024</a></li>
+                
                 
             </ul>
         </li>
