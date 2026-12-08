@@ -1,0 +1,39 @@
+<script src="js/awardCategories.js" defer></script>
+    <script>
+        // Data for the "Best Stream Moment" category
+        const bestModData = {
+            title: 'Worst Game Company',
+            description: 'The game company which brought the most evil onto the world this year. From the unholy organist, a hymn of hate.',
+            nominees: [
+                {
+                    title: 'Activision',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/brent.jpg',
+                    mediaTitle: 'nominee one',
+                },
+                {
+                    title: 'Blizzard',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/nightbot.png',
+                    mediaTitle: 'Nominee Two',
+
+                },
+                {
+                    title: 'Activision Blizzard',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/nightbot.png',
+                    mediaTitle: 'Nominee Two',
+                    isWinner: true
+
+                },
+
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestModData);
+        });
+
+    </script>

@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <!-- Match the page width to the device width so responsive CSS works correctly. -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>2024 JustJasen Jaccolades</title>
+    <title>2023 JustJasen Jaccolades</title>
     <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
     <script src="js/navigationContent.js" defer></script>
     <script src="js/responsiveDesign.js" defer></script>
@@ -32,7 +32,7 @@
             </div>
 
             <div class="annual-description">
-                <p>Jasen puts on his biggest show yet, but he's going to need a little bit of help to get it done.'</p>
+                <p>Jasen puts on his biggest show yet, but he's going to need a little bit of help to get it done.</p>
             </div>
         </section>
 
@@ -48,48 +48,270 @@
     </main>
 
 
-    <!--put first nominee back here when you have the time-->
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+
+        const guaranteeData = {
+            title: 'JustJasen Guarantee',
+            description: 'Jasen\'s commitment to always be good at videogames.',
+            nominees: [
+                {
+                    title: 'Gelato Beach Episode 8 First Try',
+                    mediaType: 'image',
+                    imageUrl: 'images/deimos/deimosimage1.jpg',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'nominee one',
+                    isWinner: true
+                },
+                {
+                    title: 'Falling Down an Elevator',
+                    mediaType: 'video-link',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'TOTK Snipe',
+                    mediaType: 'video-link',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Steve Dies',
+                    mediaType: 'image',
+                    imageUrl: 'images/deimos/deimosimage2.jpg',
+                    mediaTitle: 'nominee three',
+                    isWinner: true
+
+                },
+                {
+                    title: 'Killing 90  Pikmin',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/aHkoK611_nM',
+                    mediaTitle: 'Nominee four video',
+
+
+                },
+                {
+                    title: 'First Try Chuckster',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/aHkoK611_nM',
+                    mediaTitle: 'Nominee four video',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', guaranteeData);
+        });
+
+    </script>
 
     <script src="js/awardCategories.js" defer></script>
     <script>
-        // Data for the "Best Stream Moment" category
-        const bestVideoData = {
-            title: 'Best Video',
-            description: 'The best video Jasen released this year.',
+        const memeData = {
+            title: 'Best Meme',
+            description: 'The best meme created during the year. Cultural impact matters.',
             nominees: [
                 {
-                    title: 'Super Mario 64 but the levels are Randomly Generated',
+                    title: 'IN A MINUTE!!!',
                     mediaType: 'embed',
                     imageUrl: 'https://www.youtube.com/embed/4alKk_fEjG0?si=FxANf7_dNqj-WBNx',
-                    
+
                     mediaTitle: 'nominee one'
                 },
                 {
-                    title: 'Great Plateau VS Great Sky Island',
+                    title: 'Canon Events',
                     mediaType: 'embed',
                     imageUrl: 'https://www.youtube.com/embed/SSbIQRXqg5Y?si=u5IncugTLZY1zf2o',
                     mediaTitle: 'Nominee Two'
                 },
                 {
-                    title: 'New Super Mario bros DS - Tarnished by Time',
+                    title: 'The Grimace Shake',
                     mediaType: 'embed',
                     imageUrl: 'https://www.youtube.com/embed/obGqC6DgsEw?si=voJEH4CbeJD6LDMY',
                     mediaTitle: 'nominee three',
 
                 },
                 {
-                    title: 'What YOU Missed about Alarmo',
+                    title: 'Dandori Issue',
                     mediaType: 'embed',
                     imageUrl: 'https://www.youtube.com/embed/l_2e2pHggN0?si=rrkp_OXpVwMorX31',
                     mediaTitle: 'Nominee four video',
 
                 },
                 {
-                    title: 'Mario Hoops 3 on 3 retrospective',
+                    title: 'Barbenheimer',
                     mediaType: 'embed',
                     imageUrl: 'https://www.youtube.com/embed/Wi8FgdvnVZI?si=WePfhrCj_PUyyt7D',
                     mediaTitle: 'Nominee Five',
                     isWinner: true
+                },
+                {
+                    title: 'The West Has Fallen',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/Wi8FgdvnVZI?si=WePfhrCj_PUyyt7D',
+                    mediaTitle: 'Nominee Five',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', memeData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestStreamMomentData = {
+            title: 'Best Stream Moment',
+            description: 'The absolute best moment to happen on stream all year.',
+            nominees: [
+                {
+                    title: 'The Weed Story',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/C5krZuDPzkU?si=5xDEJBg3qe89RE0-',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Meeting Phantom Ganon',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/Bm0auBnEeGM?si=fdQXCc0ptE7mPxcQ',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'First Gleeok Fight',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/xd8lbphF9Fw?si=JBVSElCCbJkcOZMz',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'Mario VS Hysterical Laugh',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/X7XB8zfksjU?si=z7ne5HaQ_5ua0Y0x',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'Only Justin is Born',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/AHdVVj0GNkk?si=bjb4EKiqLaRxEgpq',
+                    mediaTitle: 'Nominee Five'
+                }
+                                                    {
+                    title: 'JASEN PLEASE',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/AHdVVj0GNkk?si=bjb4EKiqLaRxEgpq',
+                    mediaTitle: 'Nominee Five',
+                    isWinner: true,
+                }
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestStreamMomentData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        //bug where if text is long enough it starts to go out of box, fix later just reduced title length for now
+        const bigDisappointmentData = {
+            title: 'Biggest Disappointment',
+            description: 'The biggest disappointment of the year in the sector of entertainment.',
+            nominees: [
+                {
+                    title: 'Youtube AD Block Policy',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/ram.jpg',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Lord of the Rings: Gollum',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/ps5pro.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Unity Fee Pre Installation',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/gpu.jpg',
+                    mediaTitle: 'Nominee Two',
+                    isWinner: true
+                },
+                {
+                    title: 'PS5 Slim Price',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/80.jpg',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: 'Backlog Beast being literally one episode',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/prime4.jpg',
+                    mediaTitle: 'Nominee four video',
+                },
+
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bigDisappointmentData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestVideoData = {
+            title: 'Best Video',
+            description: 'The best video Jasen released this year.',
+            nominees: [
+                {
+                    title: 'Geurdo Desert without Teleporting is painful',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/6I0LygiTjv8?si=yIknIB2oikFsd6_U',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Metroid Prime - Backlog Beast',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/b8YBeK2IQWI?si=uYlIOGzWLbtsf9Ui',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Mario U\'s SECRET versus mode: The Jungle',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/-eXRNbeVS_M?si=zLVKVrMc-xAXLFGz',
+                    mediaTitle: 'nominee three',
+                    isWinner: true
+
+                },
+                {
+                    title: 'Nintendo Land Multiplayer is an All-Time classic',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/tS76UQwwARk?si=UJGCxjCkVxYGKaGF',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'Mario Kart but my Twitch Chat is distracting me',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/e5cSJYxQ2zo?si=NdSDuVqvDJzqAjSt',
+                    mediaTitle: 'Nominee Five'
                 },
 
             ]
@@ -102,35 +324,35 @@
 
     </script>
 
+
+
     <script src="js/awardCategories.js" defer></script>
     <script>
-        // Data for the "Best Stream Moment" category
         const bestThumbnailData = {
             title: 'Best Thumbnail',
             description: 'The thumbnail with the best graphic design.',
             nominees: [
                 {
-                    title: 'New Super Mario Bros DS - Tarnished by Time',
+                    title: 'Fire Emblem Disengage',
                     mediaType: 'image',
                     imageUrl: 'images/2024/NSMBTarnishedThumb.png',
-                    
+
                     mediaTitle: 'nominee one',
-                    isWinner: true
                 },
                 {
-                    title: 'All of Breath of the Wild without Teleporting',
+                    title: 'Metroid Prime: The Quest for Monetization',
                     mediaType: 'image',
                     imageUrl: 'images/2024/NoTeleportFullThumb.png',
                     mediaTitle: 'Nominee Two'
                 },
                 {
-                    title: 'Did Mario 64 DS Improve the Stages',
+                    title: 'Encouraging Sidon to Get a Divorce',
                     mediaType: 'image',
                     imageUrl: 'images/2024/MarioLevelComparisonThumb.png',
                     mediaTitle: 'Nominee Two'
                 },
                 {
-                    title: 'Mario Hoops 3 on 3 retrospective',
+                    title: 'King Boo Torture - Super Mario Sunshine',
                     mediaType: 'image',
                     imageUrl: 'images/2024/mariohoopsthumb.png',
                     mediaTitle: 'nominee three',
@@ -138,11 +360,18 @@
 
                 },
                 {
-                    title: 'Mario 64 Coop Deluxe - LIVE',
+                    title: 'Pro Gamer Destroys Mario Sunshine',
                     mediaType: 'image',
                     imageUrl: 'images/2024/Mario64Coop.png',
                     mediaTitle: 'Nominee four video',
 
+                },
+                {
+                    title: 'Mario Hoops 3 on 3',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+                    isWinner: true
                 },
 
             ]
@@ -155,123 +384,9 @@
 
     </script>
 
-    <script src="js/awardCategories.js" defer></script>
-    <script>
-        // Data for the "Best Stream Moment" category
-        const bestNewsData = {
-            title: 'Best Video to make the News',
-            description: 'The best video which was featured on a media outlet.',
-            nominees: [
-                {
-                    title: 'BOTW but its on DS',
-                    mediaType: 'embed',
-                    imageUrl: 'https://www.youtube.com/embed/YHG9ujR-Ew0?si=VVE9u5faEJ5mZ9GV',
-                    mediaTitle: 'nominee one',
-
-                },
-                {
-                    title: 'Randomized Mario 64 Levels',
-                    mediaType: 'embed',
-                    imageUrl: 'https://www.youtube.com/embed/4alKk_fEjG0?si=FxANf7_dNqj-WBNx',
-                    mediaTitle: 'Nominee Two',
-                    isWinner: true
-                },
-
-
-            ]
-        };
-
-        // Generate the category when DOM is ready
-        document.addEventListener('DOMContentLoaded', function () {
-            generateAwardCategory('bestStreamMoment', bestNewsData);
-        });
-
-    </script>
 
     <script src="js/awardCategories.js" defer></script>
     <script>
-        // Data for the "Best Stream Moment" category
-        const bestModData = {
-            title: 'Best Mod',
-            description: 'The mod which helped the community the most.',
-            nominees: [
-                {
-                    title: 'Brent',
-                    mediaType: 'image',
-                    imageUrl: 'images/2024/brent.jpg',
-                    mediaTitle: 'nominee one',
-                    isWinner: true
-                },
-                {
-                    title: 'Nightbot',
-                    mediaType: 'image',
-                    imageUrl: 'images/2024/nightbot.png',
-                    mediaTitle: 'Nominee Two',
-
-                },
-
-
-            ]
-        };
-
-        // Generate the category when DOM is ready
-        document.addEventListener('DOMContentLoaded', function () {
-            generateAwardCategory('bestStreamMoment', bestModData);
-        });
-
-    </script>
-
-    <script src="js/awardCategories.js" defer></script>
-    <script>
-        // Data for the "Best Stream Moment" category
-        //joke is that category name is long but because of bug reduced it for now
-        const bestBrentData = {
-            title: 'Best Game Gifted by Brent',
-            description: '',
-            nominees: [
-                {
-                    title: 'SJ-19 Learns to Love',
-                    mediaType: 'image',
-                    imageUrl: 'images/2024/sj19.jpg',
-                    mediaTitle: 'nominee one',
-
-                },
-                {
-                    title: 'Animal Well',
-                    mediaType: 'image',
-                    imageUrl: 'images/2024/animalwell.jpg',
-                    mediaTitle: 'Nominee Two'
-                },
-                {
-                    title: 'Sonic Frontiers',
-                    mediaType: 'image',
-                    imageUrl: 'images/2024/frontiers.jpg',
-                    mediaTitle: 'Nominee Two',
-                    isWinner: true
-                },
-                {
-                    title: 'Squirrel With a Gun',
-                    mediaType: 'image',
-                    imageUrl: 'images/2024/squriel.jpg',
-                    mediaTitle: 'nominee three',
-
-
-                },
-
-
-            ]
-        };
-
-        // Generate the category when DOM is ready
-        document.addEventListener('DOMContentLoaded', function () {
-            generateAwardCategory('bestStreamMoment', bestBrentData);
-        });
-
-    </script>
-
-    <script src="js/awardCategories.js" defer></script>
-    <script>
-        // Data for the "Best Stream Moment" category
         const bestChatData = {
             title: 'Best Chat Message',
             description: 'The best viewer contribution of the year.',
@@ -328,10 +443,283 @@
 
     </script>
 
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestVehicleData = {
+            title: 'Best Vehicle Based Accident',
+            description: 'The funniest accident with the involvement of a vehicle. The best!',
+            nominees: [
+                {
+                    title: 'Immediately Crashing the Master Cycle Zero',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NSMBTarnishedThumb.png',
+
+                    mediaTitle: 'nominee one',
+                    isWinner: true
+                },
+                {
+                    title: 'TOTK Minecart Fall',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NoTeleportFullThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Master Kohga runs over  Link',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/MarioLevelComparisonThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Falling for two miles on Mount DK',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/mariohoopsthumb.png',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: '"Is something behind me"',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'Spark 3 car flipping over',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestVehicleData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestStreamData = {
+            title: 'Best Stream',
+            description: 'The absolute best stream to happen all year.',
+            nominees: [
+                {
+                    title: 'Spark the Electric Jester',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/WG8uJmUsGhU?si=6hW6hRW9KFP1TryJ',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Super Mario Sunshine',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/ZGmaeWaKiUg?si=022_S7xED5fA-RrN',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Mirrors TOTK',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/lv4P4KqiNZI?si=Rsv_2f6HaRa7Kqfk',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'TOTK Shrine Clearing 1',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/IPJmDqOY7hM?si=iPCedwLY28Sk2NyN',
+                    mediaTitle: 'Nominee four video',
+                    isWinner: true
+
+                },
+                {
+                    title: 'The JustJasen Birthday Smash Stream',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestStreamData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const worstStreamData = {
+            title: 'Worst Stream',
+            description: 'The absolute worst stream to happen all year.',
+            nominees: [
+                {
+                    title: 'Shadows of a Doubt',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/WG8uJmUsGhU?si=6hW6hRW9KFP1TryJ',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Return to the Coin Game',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/ZGmaeWaKiUg?si=022_S7xED5fA-RrN',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Pikmin 4 - Trail of the Sage Leaf',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/lv4P4KqiNZI?si=Rsv_2f6HaRa7Kqfk',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'Boats! - Tears of the Kingdom Engineering',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/IPJmDqOY7hM?si=iPCedwLY28Sk2NyN',
+                    mediaTitle: 'Nominee four video',
+                    isWinner: true
+
+                },
+                {
+                    title: 'Death Road to Canada but the stream ends when I die',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+                {
+                    title: 'Season: A Letter to the Future',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', worstStreamData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const worstJokeData = {
+            title: 'Worst Joke',
+            description: 'The absolute worst joke to be told all year.',
+            nominees: [
+                {
+                    title: 'Canada Jokes',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/WG8uJmUsGhU?si=6hW6hRW9KFP1TryJ',
+                    mediaTitle: 'nominee one',
+                    isWinner: true
+                },
+                {
+                    title: 'Arc Jokes',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/ZGmaeWaKiUg?si=022_S7xED5fA-RrN',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Fire Emblem Disengage',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/lv4P4KqiNZI?si=Rsv_2f6HaRa7Kqfk',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'Team Jasen/Jacob/James',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/IPJmDqOY7hM?si=iPCedwLY28Sk2NyN',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: '"Oh it\'s like Undertale"',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+                {
+                    title: '"Is this Chad? Like from the memes"',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', worstJokeData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestJokeData = {
+            title: 'Best Joke',
+            description: 'The absolute best joke to be told all year.',
+            nominees: [
+                {
+                    title: 'Billy Mays during a BRB',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/WG8uJmUsGhU?si=6hW6hRW9KFP1TryJ',
+                    mediaTitle: 'nominee one',
+                },
+                {
+                    title: 'Turning off stream after finally getting to Minecraft',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/ZGmaeWaKiUg?si=022_S7xED5fA-RrN',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: '"It\'s a good thing domestic terrorism doesn\'t exist"',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/lv4P4KqiNZI?si=Rsv_2f6HaRa7Kqfk',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'JustJasen Puns',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/IPJmDqOY7hM?si=iPCedwLY28Sk2NyN',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'J-Squad Harmonizing',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five',
+                    isWinner: true
+                },
+                {
+                    title: 'Screaming out of a cannon',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestJokeData);
+        });
+
+    </script>
+
     <!--put other categories back here when you have time-->
-
-
-
     <!--Game of the year section-->
 
 
@@ -340,35 +728,41 @@
         // Data for the Game of the Year carousel
         const gameOfYearData = [
             {
-                title: 'UFO 50',
-                award: 'Games of the Year',
+                title: 'Mosa Lina',
+                award: 'Most Satisfying',
                 image: 'images/2024/UFO50.jpg',
                 description: 'A collection of 50 games, each with completely brilliant game design (and Combatants). This collection gets straight to the heart of game design and why we find it fun to play games. Jasen was absolutely smitten.'
             },
             {
-                title: 'Crow Country',
-                award: 'Game of the Year, singular',
+                title: 'Mario Wonder',
+                award: 'Most Wonderful',
                 image: 'images/2024/crowcountry.jpg',
                 description: 'A 5 hour survival horror masterpiece with remarkable pacing, lovable characters, great puzzles, and a shocking story. If this game wasn\'t against a hoard of NES games it\'d easily be the Game of the Year. Its ending will leave you wondering for days.'
             },
             {
-                title: 'Mario Builder 64',
-                award: 'Most Innovative',
+                title: 'Rain World',
+                award: 'Most Abusive',
                 image: 'images/2024/mariobuilder.jpg',
                 description: 'Proof that a three dimensional mario maker game could be made whilst still remaining a fun and easy to use tool. Absolute brilliance in the M64 fan game space and its fun to create levels with.'
             },
             {
-                title: 'Sonic X Shadow Generations',
-                award: 'Best Remaster',
+                title: 'Spark the Electric Jester 1-3',
+                award: 'Coolest',
                 image: 'images/2024/shadow.jpg',
                 description: 'The true culmination of the Boost Formula, with levels that entirely stick to either 3D or 2D, allowing each to stand out even more. A reminder that Shadow the Hedgehog is cool as hell. Platforming Brilliance'
             },
             {
-                title: 'Astro Bot',
-                award: 'Best Feel Good Game',
+                title: 'Slay The Princess',
+                award: 'Most Romantic',
                 image: 'images/2024/astrobot.jpg',
                 description: 'The best game on PS5 to date, Astro Bot uses its processing power to the fullest by always filling the screen with amazing effects. Levels are tightly designed, and collecting different characters to fill the hub world is satisfing.'
-            }
+            },
+            {
+                title: 'The Legend of Zelda: Tears of the Kingdom',
+                award: 'Game of the Year',
+                image: 'images/2024/astrobot.jpg',
+                description: 'The best game on PS5 to date, Astro Bot uses its processing power to the fullest by always filling the screen with amazing effects. Levels are tightly designed, and collecting different characters to fill the hub world is satisfing.'
+            },
         ];
 
         // Initialize Game of the Year carousel

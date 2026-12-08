@@ -10,6 +10,9 @@ const navigationContent = `
             <ul class="nav-submenu-list" id="yearsSubmenu" hidden>
                 <li><a class="nav-link" href="2025.html" data-page="2025.html">2025</a></li>
                 <li><a class="nav-link" href="2024.html" data-page="2024.html">2024</a></li>
+                <li><a class="nav-link" href="2023.html" data-page="2023.html">2023</a></li>
+                <li><a class="nav-link" href="2022.html" data-page="2022.html">2022</a></li>
+                <li><a class="nav-link" href="2021.html" data-page="2021.html">2021</a></li>
                 
                 
             </ul>

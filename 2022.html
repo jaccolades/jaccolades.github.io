@@ -1,0 +1,566 @@
+<!doctype html>
+<!-- lang identifies the document's human language for browsers and assistive technology. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Match the page width to the device width so responsive CSS works correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2022 JustJasen Jaccolades</title>
+    <link href="css/responsiveDesign.css" rel="stylesheet" media="screen">
+    <script src="js/navigationContent.js" defer></script>
+    <script src="js/responsiveDesign.js" defer></script>
+    
+</head>
+
+<body style="--page-accent: #a31b08; --page-background-image: url('images/2025/spaceBackground.png'); --page-background-opacity: 1;">
+    <div id="pageBackground" aria-hidden="true" style="background-image: url('images/2025/spaceBackground.png'); opacity: 0.25;"></div>
+    <div id="left"></div>
+
+
+
+    <!-- Header-->
+    <main id="middle">
+        <section class="annual-header" aria-labelledby="annual-title">
+            <h1 id="annual-title">
+                <img class="annual-logo" src="images/2025/Jaccolades5logothin.png" alt="Jaccolades 2025">
+            </h1>
+            <p class="annual-subtitle">A Dynamic Stage</p>
+
+            <div class="annual-video">
+                <iframe src="https://www.youtube.com/embed/2Fiz0w2L4Sc?si=3M9DiIsVHvF2JSZM"
+                        title="Jaccolades 2025 presentation"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+
+            <div class="annual-description">
+                <p>The sequel to the original Jaccolades upped the ante by make the stage scene a dynamic place, where bits and pieces of it would move and change throughout the course of the show, bringing the production to another level. Use of greenscreen effects and an expanded
+                guest list further heightened the production. It was the first time Original Characters such as Skele appeared in a Jaccolades. This one set the trend for how to improve the Jaccolades.</p>
+            </div>
+        </section>
+
+        <!-- End Header-->
+        <!-- Main Content-->
+        <!-- Award Categories Container -->
+        <div id="awardCategory-bestStreamMoment"></div>
+
+        <!-- Game of the Year Component -->
+        <section class="game-of-year" aria-labelledby="gameOfYear-title">
+            <div id="gameOfYear-container"></div>
+        </section>
+    </main>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const memeData = {
+            title: 'Best Meme',
+            description: 'The best meme created during the year. Cultural impact matters.',
+            nominees: [
+                {
+                    title: 'Freddy Fazbear what happened?',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/4alKk_fEjG0?si=FxANf7_dNqj-WBNx',
+
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'No maidens?',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/SSbIQRXqg5Y?si=u5IncugTLZY1zf2o',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Will Smith Slap',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/obGqC6DgsEw?si=voJEH4CbeJD6LDMY',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'Why isn\'t possible?',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/l_2e2pHggN0?si=rrkp_OXpVwMorX31',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'Morbius',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/Wi8FgdvnVZI?si=WePfhrCj_PUyyt7D',
+                    mediaTitle: 'Nominee Five',
+                    isWinner: true
+                },
+                {
+                    title: 'Name Soundalikes',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/Wi8FgdvnVZI?si=WePfhrCj_PUyyt7D',
+                    mediaTitle: 'Nominee Five',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', memeData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bigDisappointmentData = {
+            title: 'Biggest Disappointment',
+            description: 'The biggest disappointment of the year in the sector of entertainment.',
+            nominees: [
+                {
+                    title: 'Advance Wars Curse',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/ram.jpg',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Disco Elysium creators removed',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/ps5pro.jpg',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'E3 Dies again',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/gpu.jpg',
+                    mediaTitle: 'Nominee Two',
+                    isWinner: true
+                },
+                {
+                    title: 'HBO Max Purge',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/80.jpg',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: 'Overwatch 2 blocking prepaid phone plans',
+                    mediaType: 'image',
+                    imageUrl: 'images/2025/prime4.jpg',
+                    mediaTitle: 'Nominee four video',
+                },
+
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bigDisappointmentData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const mostMasoMomentData = {
+            title: 'Most Masochistic Moment',
+            description: 'The time Jasen went through the most self inflicted torture for no reason.',
+            nominees: [
+                {
+                    title: 'Metroid Dread - Dread Difficulty',
+                    mediaType: '8 and a half hours of Sonic Unleashed',
+                    imageUrl: 'images/deimos/deimosimage1.jpg',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Adding funds to urchase 3DS/WiiU games',
+                    mediaType: 'video-link',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Jasen seeting up VR just to play Desert Bus for 14 minutes',
+                    mediaType: 'video-link',
+                    linkUrl: 'https://www.youtube.com/watch?v=aHkoK611_nM',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Kirby Tilting Game Final Level',
+                    mediaType: 'image',
+                    imageUrl: 'images/deimos/deimosimage2.jpg',
+                    mediaTitle: 'nominee three',
+                    isWinner: true
+
+                },
+                {
+                    title: 'Godskin Duo in Elden Ring',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/aHkoK611_nM',
+                    mediaTitle: 'Nominee four video',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', mostMasoMomentData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestVideoData = {
+            title: 'Best Video',
+            description: 'The best video Jasen released this year.',
+            nominees: [
+                {
+                    title: 'Mario VS Luigi ONLINE with Apollo',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/6I0LygiTjv8?si=yIknIB2oikFsd6_U',
+                    mediaTitle: 'nominee one'
+                },
+                {
+                    title: 'Town with No Name - The Best Story in Video Games?',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/b8YBeK2IQWI?si=uYlIOGzWLbtsf9Ui',
+                    mediaTitle: 'Nominee Two',
+                    isWinner: true
+                },
+                {
+                    title: 'Developing a gambling addiction in The Coin Game',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/-eXRNbeVS_M?si=zLVKVrMc-xAXLFGz',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: '1-1 Infinity ',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/tS76UQwwARk?si=UJGCxjCkVxYGKaGF',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'Pikmin 3 - An Imposter Among Us',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/e5cSJYxQ2zo?si=NdSDuVqvDJzqAjSt',
+                    mediaTitle: 'Nominee Five'
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestVideoData);
+        });
+
+    </script>
+
+    <!--Insert Best Game from history here-->
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const worstJokeData = {
+            title: 'Worst Joke',
+            description: 'The absolute worst joke to be told all year.',
+            nominees: [
+                {
+                    title: 'Shoutout to my viewers in *insert state*',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/WG8uJmUsGhU?si=6hW6hRW9KFP1TryJ',
+                    mediaTitle: 'nominee one',
+                    isWinner: true
+                },
+                {
+                    title: 'Cameron145',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/ZGmaeWaKiUg?si=022_S7xED5fA-RrN',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Saying "my face when"  before everything',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/lv4P4KqiNZI?si=Rsv_2f6HaRa7Kqfk',
+                    mediaTitle: 'nominee three',
+
+                },
+                {
+                    title: 'Yelling about Fruit',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/IPJmDqOY7hM?si=iPCedwLY28Sk2NyN',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: '"Mountain Two"',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+                {
+                    title: '"Redical"',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+                {
+                    title: 'Pikmin Among Us',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+                {
+                    title: '"Hey 8, like Mario Party 8"',
+                    mediaType: 'embed',
+                    imageUrl: 'https://www.youtube.com/embed/OCGvM8MGqEM?si=QXhRdrSKTvb5eMUR',
+                    mediaTitle: 'Nominee Five'
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', worstJokeData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestVehicleData = {
+            title: 'Best Vehicle Based Accident',
+            description: 'The funniest accident with the involvement of a vehicle. The best!',
+            nominees: [
+                {
+                    title: 'Coin Game hit by a bus',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NSMBTarnishedThumb.png',
+
+                    mediaTitle: 'nominee one',
+
+                },
+                {
+                    title: 'Hit by a Train',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NoTeleportFullThumb.png',
+                    mediaTitle: 'Nominee Two',
+                    isWinner: true
+                },
+                {
+                    title: 'Immediately Stuck in Snowrunner',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/MarioLevelComparisonThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Desert Bus Towed',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/mariohoopsthumb.png',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: 'Pikmin 3 Ship Explosion',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestVehicleData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestGuestData = {
+            title: 'Best Guest',
+            description: 'The best guest to be on the JustJasen youtube channel this year. The objective best contributer.',
+            nominees: [
+                {
+                    title: 'Twiggy Boy',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NSMBTarnishedThumb.png',
+
+                    mediaTitle: 'nominee one',
+                    isWinner: true
+                },
+                {
+                    title: 'Apollo',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NoTeleportFullThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Jameson',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/MarioLevelComparisonThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Don\'t Miss Tris',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/mariohoopsthumb.png',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: 'Basy',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+
+                },
+                {
+                    title: 'Luigicat',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+
+                },
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestGuestData);
+        });
+
+    </script>
+
+    <script src="js/awardCategories.js" defer></script>
+    <script>
+        const bestThumbnailData = {
+            title: 'Best Thumbnail',
+            description: 'The thumbnail with the best graphic design.',
+            nominees: [
+                {
+                    title: 'The Town With No Name - The Best Story in Gaming',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NSMBTarnishedThumb.png',
+
+                    mediaTitle: 'nominee one',
+                },
+                {
+                    title: '1-1 Infinity',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/NoTeleportFullThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Desert Bus VR',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/MarioLevelComparisonThumb.png',
+                    mediaTitle: 'Nominee Two'
+                },
+                {
+                    title: 'Mario Party: NFT Kerfuffle',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/mariohoopsthumb.png',
+                    mediaTitle: 'nominee three',
+
+
+                },
+                {
+                    title: 'Neon Walter White',
+                    mediaType: 'image',
+                    imageUrl: 'images/2024/Mario64Coop.png',
+                    mediaTitle: 'Nominee four video',
+                    isWinner: true
+
+                },
+                
+
+            ]
+        };
+
+        // Generate the category when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            generateAwardCategory('bestStreamMoment', bestThumbnailData);
+        });
+
+    </script>
+
+
+    <script src="js/gameOfYear.js" defer></script>
+    <script>
+        // Data for the Game of the Year carousel
+        const gameOfYearData = [
+            {
+                title: 'Elden Ring',
+                award: 'Best Adventure',
+                image: 'images/deimos/deimosimage1.jpg',
+                description: 'An expansive open-world action RPG that redefines the genre. With its intricate level design and challenging combat, Elden Ring stands as a masterpiece of interactive storytelling and gameplay innovation.'
+            },
+            {
+                title: 'The Stanley Parable: Ultra Deluxe',
+                award: 'Best "Sequel"',
+                image: 'images/deimos/deimosimage2.jpg',
+                description: 'A landmark achievement in computer RPGs that brings tabletop storytelling to life. With thousands of meaningful choices and incredible depth, it sets a new standard for narrative-driven games.'
+            },
+            {
+                title: 'Neon White',
+                award: 'Outstanding Visual Style',
+                image: 'images/2025/game3.jpg',
+                description: 'A fresh take on creature collection that blends survival elements with creature mechanics. Its unique approach and engaging gameplay make it a standout title in an increasingly crowded genre.'
+            },
+            {
+                title: 'Automaton Lung',
+                award: 'Swansong Award',
+                image: 'images/2025/game4.jpg',
+                description: 'A stunning visual achievement that brings the world of Midgar to life with unprecedented detail. The reimagined story delivers emotional depth while respecting the legacy of the original.'
+            },
+            {
+                title: 'Live A Live',
+                award: 'Leftfielder Award',
+                image: 'images/2025/game5.jpg',
+                description: 'An enchanting JRPG with phenomenal music composition and stylish presentation. The game combines exceptional soundtrack design with engaging gameplay to create an unforgettable experience.'
+            },
+            {
+                title: 'Dwarf Fortress',
+                award: 'Most Addicting',
+                image: 'images/2025/game5.jpg',
+                description: 'An enchanting JRPG with phenomenal music composition and stylish presentation. The game combines exceptional soundtrack design with engaging gameplay to create an unforgettable experience.'
+            },
+            {
+                title: 'Pentiment',
+                award: 'Game of the Year',
+                image: 'images/2025/game5.jpg',
+                description: 'An enchanting JRPG with phenomenal music composition and stylish presentation. The game combines exceptional soundtrack design with engaging gameplay to create an unforgettable experience.'
+            },
+        ];
+
+        // Initialize Game of the Year carousel
+        document.addEventListener('DOMContentLoaded', function () {
+            generateGameOfYear('gameOfYear', gameOfYearData);
+        });
+    </script>
+
+    <!--Nav dont delete-->
+
+    <div id="nav">
+
+
+        <div id="navContent" class="open" aria-hidden="false"></div>
+
+
+        <button type="button" id="backToTop">Back to top</button>
+    </div>
+
+</body>
+</html>
