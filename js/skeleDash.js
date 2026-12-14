@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let isGameOver = false;
     const gravity = 0.5;
     let gameOverFade = 0;
+    let isCheat = false;
 
     //player object
     const player = {
@@ -47,6 +48,8 @@ document.addEventListener('DOMContentLoaded', function() {
         if ((e.code === 'ArrowDown' || e.code === 'KeyS') && !isGameOver) {
             player.dy = player.moveForce;
         }
+        
+
         // Restart game on key press after Game Over
         if (e.code === 'Space' && isGameOver) {
             resetGame();
@@ -59,6 +62,10 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         if ((e.code === 'ArrowDown' || e.code === 'KeyS') && !isGameOver) {
             player.dy = 0;
+        }
+        if ((e.code === 'ArrowLeft' || e.code === 'KeyA') && !isGameOver) {
+            player.x = player.x - 0.5;
+            isCheat = true;
         }
     });
 
@@ -91,6 +98,13 @@ document.addEventListener('DOMContentLoaded', function() {
             player.y = 0;
             player.dy = 0;
             player.onTopWall = true;
+        }
+
+        if (player.x <= -20) {
+            player.x = 0;
+            //use window open instead for new tabs, bad for this use case
+            //window.open('https://www.youtube.com/watch?v=dQw4w9WgXcQ', '_blank');
+            window.location.href = 'extra/skelecode.html';
         }
 
         if (playerBuff >= 230) {
@@ -128,8 +142,10 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         }
 
-        score = score + 1;
-        playerBuff = playerBuff + 0.06;
+        if (!isCheat) {
+            score = score + 1;
+            playerBuff = playerBuff + 0.06;
+        }
     }
 
 
@@ -195,6 +211,8 @@ document.addEventListener('DOMContentLoaded', function() {
         player.grounded = false;
         player.onTopWall = false;
         gameOverFade = 0;
+        isCheat = false;
+        player.x = 50; // Reset player x position
     }
 
     function gameLoop() {

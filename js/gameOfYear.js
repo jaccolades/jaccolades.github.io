@@ -26,6 +26,42 @@
  * </script>
  */
 
+let inputCode = "";
+
+document.addEventListener('DOMContentLoaded', function () {
+    
+
+
+
+    
+
+});
+
+
+function updateCode(selection) {
+    //variables
+    let finalCode = "123456";
+
+
+    inputCode = inputCode.toString() + selection.toString();
+
+
+    if (inputCode === finalCode) {
+        window.location.href = 'index.html';
+    }
+
+    const length = inputCode.length;
+
+    for (let i = 0; i < length; i++) {
+        if (inputCode[i] !== finalCode[i]) {
+            inputCode = "";
+            inputCode = inputCode.toString() + selection.toString();
+        }
+    }
+
+    console.log(inputCode);
+}
+
 function generateGameOfYear(componentId, gamesData) {
     if (!gamesData || !Array.isArray(gamesData) || gamesData.length === 0) {
         console.error('Invalid games data:', gamesData);
@@ -147,6 +183,7 @@ function generateGameOfYear(componentId, gamesData) {
 
         bubble.addEventListener('click', function() {
             showSlide(index);
+            updateCode(index + 1); // Update code based on bubble index (1-based)
         });
 
         bubbles.push(bubble);

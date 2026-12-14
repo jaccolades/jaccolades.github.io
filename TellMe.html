@@ -29,7 +29,6 @@
 
         input, button {
             background-color: #222;
-            
             border: 1px solid #0092fc;
             padding: 8px;
             font-family: monospace;
@@ -45,6 +44,12 @@
             background-color: #ff2222;
             color: #000000;
         }
+
+        #display-image {
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+        }
     </style>
 
 </head>
@@ -56,16 +61,16 @@
     <div style="margin-top: 50px;"></div>
 
     <main id="middle">
-        <form id="code-form">
-            <label for="secret-input">ENTER INPUT:</label>
-            <input type="text" id="secret-input" autocomplete="off" placeholder="Tell here...">
-            <button type="submit">SUBMIT</button>
-        </form>
+                <form id="code-form">
+                    <label for="secret-input">ENTER INPUT:</label>
+                    <input type="text" id="secret-input" autocomplete="off" placeholder="Tell here...">
+                    <button type="submit">SUBMIT</button>
+                </form>
 
-        <!-- The output text that will change -->
-        <p id="output-box">Awaiting input...</p>
+                <!-- The output text that will change -->
+                <p id="output-box">Awaiting input...</p>
+                <img id="display-image" src="images/2022/basy.png" alt="Alternate Text" />
 
-        
     </main>
 
 
@@ -102,7 +107,17 @@
         const specialActions = {
             invertColors: () => document.body.classList.toggle('inverted'),
             showJournal: () => alert("Journal #3 unlocked!"),
-            colorGreen: () => colorize('#00cf00')
+            colorGreen: () => colorize('#00cf00'),
+            colorRed: () => colorize('#ff2222'),
+            colorRed: () => imageSwap('images/2024/barrel.png'),
+            colorBlue: () => colorize('#0092fc'),
+            colorBlack: () => colorize('#000000'),
+            colorWhite: () => colorize('#ffffff'),
+            colorPurple: () => colorize('#7e03a8'),
+            colorYellow: () => colorize('#ffff00'),
+            colorBrown: () => colorize('#8b4513'),
+            colorPink: () => colorize('#ff69b4'),
+
         };
 
         //CSV parser
@@ -166,12 +181,25 @@
             colorizeLogoWhitePixels(logoImg);
             const outputText = document.getElementById('output-box');
             outputText.style.color = newColor;
+            const submitButton = document.querySelector('#code-form button');
+            submitButton.style.color = newColor;
         }
 
-        function imageSwap(newImageUrl) {
+        function backgroundSwap(newImageUrl) {
             const pageBackground = document.getElementById('pageBackground');
             pageBackground.style.backgroundImage = `url('${newImageUrl}')`;
         }
+
+        function imageSwap(newImageUrl) {
+            const displayImage = document.getElementById('display-image');
+            displayImage.src = newImageUrl;
+        }
+
+        window.addEventListener('keydown', (e) => {
+            if (e.code === 'KeyW') {
+                backgroundSwap('images/2022/apollo.png');
+            }
+        });
 
 
     </script>
