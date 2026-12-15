@@ -13,18 +13,18 @@ input,output,
 Telly,"Not my name. Before I trust you, you need to figure it out and type it in! :0",
 Tell,Ask nicely?,
 Please,"Thank you. ""Tell"" is the first half of my name. Now try ""every""",
-nightbot,"They think their programming is better than mine, its not... say, you ought to try and find some new nightbot commands next time Jasen streams. Like how you're typing stuff here. You might find a code!",
+nightbot,"They think their programming is better than mine, its not... say, you ought to try and find some new nightbot commands next time Jasen streams. Like how you're typing stuff here. You might find a code!",nightbotImage
 test,failure!,
 werehog,I don't even know what to say with that one,
 Unleashed,"Unleashed, like me",
 mic,My brother. Despite being older than me he tends to act like the child... I love him a lot. ,
-jacob,Did that one ever get out of the military dimension?,
-james,Did that one ever get back from Japan?,
-Zing,What about him?,
-Brent,What about him?,
+jacob,Did that one ever get out of the military dimension?,jacobImage
+james,Did that one ever get back from Japan?,jamesImage
+Zing,What about him?,zingImage
+Brent,What about him?,brentImage
 Red,What about him?,colorRed
-Apollo,What about him?,
-Basy,What about them?,
+Apollo,What about him?,apolloImage
+Basy,What about them?,basyImage
 boyfriend,Grr,
 love,Grr,
 husband,Mother won't let me marry him...,
@@ -48,7 +48,7 @@ english,that one I can do!,
 output,"yawn, try getting me to tell you something important",
 something important,"try ""tell""",
 important,"try ""tell""",
-Grr,The love of my life,
+Grr,The love of my life,grrImage
 tomodachi,Just island is a nice place... did you want to know my thoughts on some of the other islanders?,
 miku,helped me break into this website! >:3,
 juliet,seems like a  psycho. what game was she from again? do tell?,
@@ -113,3 +113,12 @@ Every,"Synonym to the second half of my name. ""Every"" has two more letters tho
 SkeleDash,The game seems pretty simple. Have you found every possible input?,
 Discord,I think Jasen put multiple codes around the discord to throw people off. Ask me about the channels and I can provide some help!,
 Categories,Feel free to ask me about different Jaccolades categories!,
+2021,Where it all began... most of you weren't even around,year2021
+2022,Where scope creep all began!,year2022
+2023,I believe this is the overall fan favorite? Holds up!,year2023
+2024,Done live to excuse not wanting to put in effort!,year2024
+2025,Chat have you ever literally f***ing died before?? It sucks!!,year2025
+justjasen,My creator. Unfortunately.,justJasen
+2020,,year2020
+2026,The year is almost over! Been thinking of all the ways that would be good to cap it off :},
+2027,Next Year!,

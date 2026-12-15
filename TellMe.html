@@ -21,15 +21,16 @@
 
         button {
             color: #0092fc;
+            border: 1px solid #0092fc;
         }
 
         input {
-            color: #ffffff
+            color: #ffffff;
+            border: 1px solid #0092fc;
         }
 
         input, button {
             background-color: #222;
-            border: 1px solid #0092fc;
             padding: 8px;
             font-family: monospace;
         }
@@ -68,8 +69,8 @@
                 </form>
 
                 <!-- The output text that will change -->
-                <p id="output-box">Awaiting input...</p>
-                <img id="display-image" src="images/2022/basy.png" alt="Alternate Text" />
+                <p id="output-box">...</p>
+                <img id="display-image" src="images/2022/.png" alt="" />
 
     </main>
 
@@ -87,7 +88,7 @@
             const userCode = inputBox.value.trim().toLowerCase();
 
             if (userCode === '') {
-                outputBox.textContent = "You didn't type anything.";
+                outputBox.textContent = "You didn't type anything!";
                 return;
             }
 
@@ -98,18 +99,19 @@
                     specialActions[entry.action]();
                 }
             } else {
-                outputBox.textContent = `ERROR: "${inputBox.value}" is not a valid code.`;
+                outputBox.textContent = `I don't have anything to say about "${inputBox.value}"`;
             }
             inputBox.value = '';
         });
 
         // Define special actions
         const specialActions = {
-            invertColors: () => document.body.classList.toggle('inverted'),
-            showJournal: () => alert("Journal #3 unlocked!"),
+            //color manipulatons
+
+            //invertColors: () => document.body.classList.toggle('inverted'),
             colorGreen: () => colorize('#00cf00'),
             colorRed: () => colorize('#ff2222'),
-            colorRed: () => imageSwap('images/2024/barrel.png'),
+            colorRed: () => redCatch(),
             colorBlue: () => colorize('#0092fc'),
             colorBlack: () => colorize('#000000'),
             colorWhite: () => colorize('#ffffff'),
@@ -117,6 +119,30 @@
             colorYellow: () => colorize('#ffff00'),
             colorBrown: () => colorize('#8b4513'),
             colorPink: () => colorize('#ff69b4'),
+
+            //image swaps
+
+            apolloImage: () => imageSwap('images/2022/apollo.png'),
+            basyImage: () => imageSwap('images/2022/basy.png'),
+            zingImage: () => imageSwap('images/2024/zing.png'),
+            jacobImage: () => imageSwap('images/2022/jacob.jpg'),
+            jamesImage: () => imageSwap('images/2022/Jameson.png'),
+            nightbotImage: () => imageSwap('images/2024/nightbot.png'),
+            brentImage: () => imageSwap('images/2024/brent.jpg'),
+            grrImage: () => imageSwap('images/debug/JustGRR.png'),
+
+            //background swaps
+
+            year2021: () => backgroundSwap('images/2021/theaterbackground.png'),
+            year2022: () => backgroundSwap('images/2022/2022background.png'),
+            year2023: () => backgroundSwap('images/2023/stagebackground.jpg'),
+            year2024: () => backgroundSwap('images/2024/2024BackgroundPicture.png'),
+            year2025: () => backgroundSwap('images/2025/spaceBackground.png'),
+
+            //links
+
+            justJasen: () => openLink('https://www.youtube.com/@Just_Jasen'),
+            year2020: () => openLinkHistory('2020.html'),
 
         };
 
@@ -196,11 +222,23 @@
         }
 
         window.addEventListener('keydown', (e) => {
-            if (e.code === 'KeyW') {
-                backgroundSwap('images/2022/apollo.png');
+            if (e.code === 'KeyJ') {
+                imageSwap('images/2022/apollo.png');
             }
         });
 
+        function redCatch() {
+            colorize('#ff2222');
+            backgroundSwap('images/2024/barrel.png');
+        }
+
+        function openLink(linkUrl) {
+            window.open(linkUrl, '_blank');
+        }
+
+        function openLinkHistory(linkUrl) {
+            window.location.href = linkUrl;
+        }
 
     </script>
 
