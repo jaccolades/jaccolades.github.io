@@ -47,7 +47,7 @@ function updateCode(selection) {
 
 
     if (inputCode === finalCode) {
-        window.location.href = 'index.html';
+        window.location.href = 'extra/justsourcetest.html';
     }
 
     const length = inputCode.length;
