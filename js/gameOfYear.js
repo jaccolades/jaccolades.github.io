@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 function updateCode(selection) {
     //variables
-    let finalCode = "123456";
+    let finalCode = "351241";
 
 
     inputCode = inputCode.toString() + selection.toString();

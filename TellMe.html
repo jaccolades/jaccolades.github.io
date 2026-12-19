@@ -189,8 +189,8 @@
             })
             .then(csvText => {
                 parseCSV(csvText);
-                inputBox.placeholder = "Type here...";
-                outputBox.textContent = "Awaiting input...";
+                inputBox.placeholder = "Tell Here...";
+                outputBox.textContent = "...";
             })
             .catch(err => {
                 outputBox.textContent = "Database error: " + err.message;
@@ -222,14 +222,14 @@
         }
 
         window.addEventListener('keydown', (e) => {
-            if (e.code === 'KeyJ') {
+            if (e.code === '') {
                 imageSwap('images/2022/apollo.png');
             }
         });
 
         function redCatch() {
             colorize('#ff2222');
-            backgroundSwap('images/2024/barrel.png');
+            imageSwap('images/2024/barrel.png');
         }
 
         function openLink(linkUrl) {
