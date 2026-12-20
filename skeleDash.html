@@ -24,7 +24,7 @@
         #smoke-source {
             position: fixed;
             bottom: 0px;
-            left: 0%;
+            left: 60%;
             transform: translateX(-0%);
             width: 180px;
             z-index: 2;
@@ -95,40 +95,7 @@
 
     <br />
     <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
+    
 
 
 
@@ -153,72 +120,6 @@
         <img id="smoke-source" src="images/blue.png" />
         <!---->
     </a>
-
-
-
-    <script>
-        // ==========================================
-        // EASY SMOKE CONFIGURATION
-        // ==========================================
-        const smokeConfig = {
-            sourceId: 'smoke-source',      // ID of the image at the bottom
-            spawnInterval: 150,            // Milliseconds between new puffs (lower = thicker smoke)
-            minSize: 15,                   // Minimum starting circle diameter (px)
-            maxSize: 45,                   // Maximum starting circle diameter (px)
-            endScale: 2.5,                 // How much the circle grows before disappearing (2.5 = 250%)
-            minDuration: 3000,             // Fastest rise time (ms)
-            maxDuration: 6000,             // Slowest rise time (ms)
-            riseHeight: 200,               // How high the smoke floats before vanishing (px)
-            horizontalDrift: 80,           // Max left/right wind sway (px)
-            startOpacity: 0.4,             // Starting visibility (0.0 to 1.0)
-            blurAmount: '9px',             // Softness of the smoke edges
-            color: 'rgba(66, 135, 245, 1)'// Smoke color
-        };
-
-        //function createSmokePuff() {
-        //const source = document.getElementById(smokeConfig.sourceId);
-        if (!source) return;
-
-        const puff = document.createElement('div');
-        puff.classList.add('smoke');
-
-        // 1. Randomize size and duration
-        const size = Math.random() * (smokeConfig.maxSize - smokeConfig.minSize) + smokeConfig.minSize;
-        const duration = Math.random() * (smokeConfig.maxDuration - smokeConfig.minDuration) + smokeConfig.minDuration;
-
-        // 2. Randomize horizontal wind drift (-drift to +drift)
-        const driftX = (Math.random() - 0.5) * 2 * smokeConfig.horizontalDrift;
-
-        // 3. Find the top-center of your image
-        const rect = source.getBoundingClientRect();
-        const startX = rect.left + (rect.width / 2) - (size / 2);
-        const startY = rect.top; // Spawns at the top edge of the image
-
-        // 4. Apply styles and CSS variables
-        puff.style.width = `${size}px`;
-        puff.style.height = `${size}px`;
-        puff.style.left = `${startX}px`;
-        puff.style.top = `${startY}px`;
-        puff.style.backgroundColor = smokeConfig.color;
-        puff.style.filter = `blur(${smokeConfig.blurAmount})`;
-        puff.style.animationDuration = `${duration}ms`;
-
-        puff.style.setProperty('--start-opacity', smokeConfig.startOpacity);
-        puff.style.setProperty('--drift-x', `${driftX}px`);
-        puff.style.setProperty('--rise-height', `${smokeConfig.riseHeight}px`);
-        puff.style.setProperty('--end-scale', smokeConfig.endScale);
-
-        document.body.appendChild(puff);
-
-        // 5. Remove the element after its animation ends so the page never lags
-        setTimeout(() => {
-            puff.remove();
-        }, duration);
-                                                                                                            }
-
-        // Start generating smoke
-        // setInterval(createSmokePuff, smokeConfig.spawnInterval);
-    </script>
 
 </body>
 </html>
