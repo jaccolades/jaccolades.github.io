@@ -37,6 +37,18 @@
             pointer-events: none; /* Lets users click through the smoke */
             z-index: 1;
             animation: riseAndFade linear forwards;
+            opacity: 0.2;
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 20s ease-in forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 0.2;
+            }
         }
 
         /* Keyframes use CSS variables passed in from JavaScript */
@@ -88,62 +100,12 @@
     <br />
     <br />
     <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
+    
+ 
 
-    <a href="TellMe.html">
+    <a class="fade-in" href="TellMe.html">
         <img id="smoke-source" src="images/blue.png" />
+        <!---->
     </a>
 
 
@@ -167,8 +129,8 @@
             color: 'rgba(66, 135, 245, 1)'// Smoke color
         };
 
-        function createSmokePuff() {
-            const source = document.getElementById(smokeConfig.sourceId);
+        //function createSmokePuff() {
+            //const source = document.getElementById(smokeConfig.sourceId);
             if (!source) return;
 
             const puff = document.createElement('div');
@@ -209,7 +171,7 @@
         }
 
         // Start generating smoke
-        setInterval(createSmokePuff, smokeConfig.spawnInterval);
+       // setInterval(createSmokePuff, smokeConfig.spawnInterval);
     </script>
 
 </body>
