@@ -22,11 +22,11 @@
 
         /* Your image anchored at the bottom */
         #smoke-source {
-            position: absolute;
+            position: fixed;
             bottom: 0px;
-            left: 50%;
+            left: 0%;
             transform: translateX(-0%);
-            width: 120px;
+            width: 180px;
             z-index: 2;
         }
 
@@ -92,16 +92,62 @@
 
     <script src="js/skeleDash.js" defer></script>
 
+
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+
+
+
     <!--Nav dont delete-->
     <div id="nav">
         <div id="navContent" class="open" aria-hidden="false"></div>
         <button type="button" id="backToTop">Back to top</button>
     </div>
-    <br />
-    <br />
-    <br />
-    
- 
+
+
+
+
+
+
+    <h1 style="font-size: 0.4px;">Property of Skele</h1>
+
+
+
 
     <a class="fade-in" href="TellMe.html">
         <img id="smoke-source" src="images/blue.png" />
@@ -130,48 +176,48 @@
         };
 
         //function createSmokePuff() {
-            //const source = document.getElementById(smokeConfig.sourceId);
-            if (!source) return;
+        //const source = document.getElementById(smokeConfig.sourceId);
+        if (!source) return;
 
-            const puff = document.createElement('div');
-            puff.classList.add('smoke');
+        const puff = document.createElement('div');
+        puff.classList.add('smoke');
 
-            // 1. Randomize size and duration
-            const size = Math.random() * (smokeConfig.maxSize - smokeConfig.minSize) + smokeConfig.minSize;
-            const duration = Math.random() * (smokeConfig.maxDuration - smokeConfig.minDuration) + smokeConfig.minDuration;
+        // 1. Randomize size and duration
+        const size = Math.random() * (smokeConfig.maxSize - smokeConfig.minSize) + smokeConfig.minSize;
+        const duration = Math.random() * (smokeConfig.maxDuration - smokeConfig.minDuration) + smokeConfig.minDuration;
 
-            // 2. Randomize horizontal wind drift (-drift to +drift)
-            const driftX = (Math.random() - 0.5) * 2 * smokeConfig.horizontalDrift;
+        // 2. Randomize horizontal wind drift (-drift to +drift)
+        const driftX = (Math.random() - 0.5) * 2 * smokeConfig.horizontalDrift;
 
-            // 3. Find the top-center of your image
-            const rect = source.getBoundingClientRect();
-            const startX = rect.left + (rect.width / 2) - (size / 2);
-            const startY = rect.top; // Spawns at the top edge of the image
+        // 3. Find the top-center of your image
+        const rect = source.getBoundingClientRect();
+        const startX = rect.left + (rect.width / 2) - (size / 2);
+        const startY = rect.top; // Spawns at the top edge of the image
 
-            // 4. Apply styles and CSS variables
-            puff.style.width = `${size}px`;
-            puff.style.height = `${size}px`;
-            puff.style.left = `${startX}px`;
-            puff.style.top = `${startY}px`;
-            puff.style.backgroundColor = smokeConfig.color;
-            puff.style.filter = `blur(${smokeConfig.blurAmount})`;
-            puff.style.animationDuration = `${duration}ms`;
+        // 4. Apply styles and CSS variables
+        puff.style.width = `${size}px`;
+        puff.style.height = `${size}px`;
+        puff.style.left = `${startX}px`;
+        puff.style.top = `${startY}px`;
+        puff.style.backgroundColor = smokeConfig.color;
+        puff.style.filter = `blur(${smokeConfig.blurAmount})`;
+        puff.style.animationDuration = `${duration}ms`;
 
-            puff.style.setProperty('--start-opacity', smokeConfig.startOpacity);
-            puff.style.setProperty('--drift-x', `${driftX}px`);
-            puff.style.setProperty('--rise-height', `${smokeConfig.riseHeight}px`);
-            puff.style.setProperty('--end-scale', smokeConfig.endScale);
+        puff.style.setProperty('--start-opacity', smokeConfig.startOpacity);
+        puff.style.setProperty('--drift-x', `${driftX}px`);
+        puff.style.setProperty('--rise-height', `${smokeConfig.riseHeight}px`);
+        puff.style.setProperty('--end-scale', smokeConfig.endScale);
 
-            document.body.appendChild(puff);
+        document.body.appendChild(puff);
 
-            // 5. Remove the element after its animation ends so the page never lags
-            setTimeout(() => {
-                puff.remove();
-            }, duration);
-        }
+        // 5. Remove the element after its animation ends so the page never lags
+        setTimeout(() => {
+            puff.remove();
+        }, duration);
+                                                                                                            }
 
         // Start generating smoke
-       // setInterval(createSmokePuff, smokeConfig.spawnInterval);
+        // setInterval(createSmokePuff, smokeConfig.spawnInterval);
     </script>
 
 </body>
